@@ -30,10 +30,10 @@ import {
   RefreshCw,
   Link2
 } from 'lucide-react'
-import { quizPart1, quizPart2, quizPart3, quizPart4, quizPart5, quizPart6, quizPart7, quizPart8, quizPart9, quizPart10, quizPart11, quizPart12, quizPart13, quizPart14 } from '@/lib/quiz-data'
+import { quizPart1, quizPart2, quizPart3, quizPart4, quizPart5, quizPart6, quizPart7, quizPart8, quizPart9, quizPart10, quizPart11, quizPart12, quizPart13, quizPart14, quizPart15 } from '@/lib/quiz-data'
 
-type Screen = 'cover' | 'part1' | 'part2' | 'part3' | 'part4' | 'part5' | 'part6' | 'part7' | 'part8' | 'part9' | 'part10' | 'part11' | 'part12' | 'part13' | 'part14' | 'all' | 'results'
-type QuizMode = 'all' | 'part1' | 'part2' | 'part3' | 'part4' | 'part5' | 'part6' | 'part7' | 'part8' | 'part9' | 'part10' | 'part11' | 'part12' | 'part13' | 'part14'
+type Screen = 'cover' | 'part1' | 'part2' | 'part3' | 'part4' | 'part5' | 'part6' | 'part7' | 'part8' | 'part9' | 'part10' | 'part11' | 'part12' | 'part13' | 'part14' | 'part15' | 'all' | 'results'
+type QuizMode = 'all' | 'part1' | 'part2' | 'part3' | 'part4' | 'part5' | 'part6' | 'part7' | 'part8' | 'part9' | 'part10' | 'part11' | 'part12' | 'part13' | 'part14' | 'part15'
 type Language = 'ar' | 'en'
 
 // GitHub Pages base path (empty when served from the domain root)
@@ -48,10 +48,10 @@ const translations = {
     groupNameShort: 'على الله حكايتنا',
     lectureTitle: 'التغذية الجزيئية - بنك الأسئلة',
     quizTitle: 'امتحان التغذية الجزيئية',
-    subtitle: 'امتحان شامل | 421 سؤال',
+    subtitle: 'امتحان شامل | 635 سؤال',
     questions: 'سؤال',
     unlimited: 'الوقت مفتوح',
-    twoParts: '14 جزء',
+    twoParts: '15 جزء',
     part1: 'الجزء الأول',
     part2: 'الجزء التاني',
     part3: 'الجزء التالت',
@@ -66,6 +66,7 @@ const translations = {
     part12: 'الجزء الثاني عشر',
     part13: 'الجزء التالت عشر',
     part14: 'الجزء الرابع عشر',
+    part15: 'الجزء الخامس عشر',
     part1Desc: 'المقدمة والتغذية الجزيئية',
     part2Desc: 'التغذية والسكري',
     part3Desc: 'أجهزة المعمل: HPLC وDHPLC وتسلسل DNA',
@@ -80,6 +81,7 @@ const translations = {
     part12Desc: 'أسئلة الشفوي: الأمراض الوراثية والسرطان',
     part13Desc: 'أسئلة الشفوي: التغذية الجينومية',
     part14Desc: 'الشيت العملي المحلول',
+    part15Desc: 'أسئلة الشفوي المحتملة (امتحانات سابقة)',
     allQuestions: 'كل الأسئلة',
     preparedBy: 'إعداد',
     chooseLanguage: 'اختار اللغة',
@@ -120,6 +122,7 @@ const translations = {
     modePart12: 'الجزء الثاني عشر',
     modePart13: 'الجزء التالت عشر',
     modePart14: 'الجزء الرابع عشر',
+    modePart15: 'الجزء الخامس عشر',
     part1Topics: 'التغذية الجزيئية، الجينات، الأوميكس',
     part2Topics: 'السكري، الأنسولين، المضاعفات',
     part3Topics: 'HPLC، DHPLC، تسلسل DNA',
@@ -134,6 +137,7 @@ const translations = {
     part12Topics: 'PKU، الفيتامينات، السرطان',
     part13Topics: 'التغذية الجينومية، تعدد الأشكال، جين اللاكتاز',
     part14Topics: 'السمنة، السرطان، السكري، أجهزة المعمل',
+    part15Topics: '8 امتحانات سابقة: فاينل وميدتيرم',
     chooseExam: 'اختار نوع الامتحان',
     comprehensiveExam: 'امتحان شامل',
     part1Title: 'الجزء الأول',
@@ -150,6 +154,7 @@ const translations = {
     part12Title: 'الجزء الثاني عشر',
     part13Title: 'الجزء التالت عشر',
     part14Title: 'الجزء الرابع عشر',
+    part15Title: 'الجزء الخامس عشر',
     designedFor: 'صُمم بـ',
     forGroup: 'لمجموعة على الله حكايتنا 😴📚',
   },
@@ -158,10 +163,10 @@ const translations = {
     groupNameShort: 'Ali Allah Hikayatna',
     lectureTitle: 'Molecular Nutrition - Question Bank',
     quizTitle: 'MOLECULAR NUTRITION QUIZ',
-    subtitle: 'Comprehensive Quiz | 421 Questions',
+    subtitle: 'Comprehensive Quiz | 635 Questions',
     questions: 'Questions',
     unlimited: 'Unlimited',
-    twoParts: '14 Parts',
+    twoParts: '15 Parts',
     part1: 'Part 1',
     part2: 'Part 2',
     part3: 'Part 3',
@@ -176,6 +181,7 @@ const translations = {
     part12: 'Part 12',
     part13: 'Part 13',
     part14: 'Part 14',
+    part15: 'Part 15',
     part1Desc: 'Introduction & Molecular Nutrition',
     part2Desc: 'Nutrition and Diabetes',
     part3Desc: 'Lab Devices: HPLC, DHPLC, DNA Sequencing',
@@ -190,6 +196,7 @@ const translations = {
     part12Desc: 'Oral Bank: Genetic Diseases & Cancer',
     part13Desc: 'Oral Bank: Nutrigenomics',
     part14Desc: 'Solved Practical Sheet',
+    part15Desc: 'Probable Oral Questions (Past Exams)',
     allQuestions: 'All Questions',
     preparedBy: 'Prepared by',
     chooseLanguage: 'Choose Language',
@@ -230,6 +237,7 @@ const translations = {
     modePart12: 'Part 12',
     modePart13: 'Part 13',
     modePart14: 'Part 14',
+    modePart15: 'Part 15',
     part1Topics: 'Molecular Nutrition, Genes, Omics',
     part2Topics: 'Diabetes, Insulin, Complications',
     part3Topics: 'HPLC, DHPLC, DNA Sequencing',
@@ -244,6 +252,7 @@ const translations = {
     part12Topics: 'PKU, Vitamins, Cancer',
     part13Topics: 'Nutrigenomics, Polymorphisms, LCT Gene',
     part14Topics: 'Obesity, Cancer, Diabetes, Lab Devices',
+    part15Topics: '8 past exams: final & mid-term',
     chooseExam: 'Choose Exam Type',
     comprehensiveExam: 'Comprehensive Exam',
     part1Title: 'Part 1',
@@ -260,6 +269,7 @@ const translations = {
     part12Title: 'Part 12',
     part13Title: 'Part 13',
     part14Title: 'Part 14',
+    part15Title: 'Part 15',
     designedFor: 'Designed with',
     forGroup: 'for Ali Allah Hikayatna 😴📚',
   }
@@ -476,7 +486,7 @@ export default function Home() {
   const [showHint, setShowHint] = useState(false)
   const [shakeFillBlank, setShakeFillBlank] = useState(false)
   const [selectedMatchTerm, setSelectedMatchTerm] = useState<number | null>(null)
-  const [partScores, setPartScores] = useState<number[]>([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+  const [partScores, setPartScores] = useState<number[]>([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
   const [showAnswer, setShowAnswer] = useState(false)
   const [answeredQuestions, setAnsweredQuestions] = useState<Set<string>>(new Set())
   const [isCorrect, setIsCorrect] = useState<boolean | null>(null)
@@ -502,8 +512,8 @@ export default function Home() {
     return shuffled
   }
 
-  const allParts = [quizPart1, quizPart2, quizPart3, quizPart4, quizPart5, quizPart6, quizPart7, quizPart8, quizPart9, quizPart10, quizPart11, quizPart12, quizPart13, quizPart14]
-  const allQuestions = useMemo(() => [...quizPart1, ...quizPart2, ...quizPart3, ...quizPart4, ...quizPart5, ...quizPart6, ...quizPart7, ...quizPart8, ...quizPart9, ...quizPart10, ...quizPart11, ...quizPart12, ...quizPart13, ...quizPart14], [])
+  const allParts = [quizPart1, quizPart2, quizPart3, quizPart4, quizPart5, quizPart6, quizPart7, quizPart8, quizPart9, quizPart10, quizPart11, quizPart12, quizPart13, quizPart14, quizPart15]
+  const allQuestions = useMemo(() => [...quizPart1, ...quizPart2, ...quizPart3, ...quizPart4, ...quizPart5, ...quizPart6, ...quizPart7, ...quizPart8, ...quizPart9, ...quizPart10, ...quizPart11, ...quizPart12, ...quizPart13, ...quizPart14, ...quizPart15], [])
   
   const getPartIndexFromScreen = (screen: Screen): number => {
     if (screen === 'part1') return 0
@@ -520,6 +530,7 @@ export default function Home() {
     if (screen === 'part12') return 11
     if (screen === 'part13') return 12
     if (screen === 'part14') return 13
+    if (screen === 'part15') return 14
     return -1
   }
 
@@ -739,7 +750,7 @@ export default function Home() {
     setMatchingSelections({})
     setFillBlankAnswers({})
     setShowAnswer(false)
-    setPartScores([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+    setPartScores([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
     setAnsweredQuestions(new Set())
     setIsCorrect(null)
     setQuestionStartTime(Date.now())
@@ -757,8 +768,8 @@ export default function Home() {
     else if (percentage >= 50) gradeEmoji = '👍'
     else gradeEmoji = '💪'
 
-    const modeLabelsAr = ['الجزء الأول', 'الجزء التاني', 'الجزء التالت', 'الجزء الرابع', 'الجزء الخامس', 'الجزء السادس', 'الجزء السابع', 'الجزء التامن', 'الجزء التاسع', 'الجزء العاشر', 'الجزء الحادي عشر', 'الجزء الثاني عشر', 'الجزء التالت عشر', 'الجزء الرابع عشر']
-    const modeLabelsEn = ['Part 1', 'Part 2', 'Part 3', 'Part 4', 'Part 5', 'Part 6', 'Part 7', 'Part 8', 'Part 9', 'Part 10', 'Part 11', 'Part 12', 'Part 13', 'Part 14']
+    const modeLabelsAr = ['الجزء الأول', 'الجزء التاني', 'الجزء التالت', 'الجزء الرابع', 'الجزء الخامس', 'الجزء السادس', 'الجزء السابع', 'الجزء التامن', 'الجزء التاسع', 'الجزء العاشر', 'الجزء الحادي عشر', 'الجزء الثاني عشر', 'الجزء التالت عشر', 'الجزء الرابع عشر', 'الجزء الخامس عشر']
+    const modeLabelsEn = ['Part 1', 'Part 2', 'Part 3', 'Part 4', 'Part 5', 'Part 6', 'Part 7', 'Part 8', 'Part 9', 'Part 10', 'Part 11', 'Part 12', 'Part 13', 'Part 14', 'Part 15']
     const modeText = language === 'ar'
       ? (quizMode === 'all' ? 'كل الأسئلة' : modeLabelsAr[modePartIndex])
       : (quizMode === 'all' ? 'All Questions' : modeLabelsEn[modePartIndex])
@@ -769,7 +780,7 @@ export default function Home() {
         `${gradeEmoji} *النتيجة:* ${totalScore}/${totalQuestions} (${percentage}%)\n`
       
       if (quizMode === 'all') {
-        const partNamesAr = ['الجزء الأول', 'الجزء التاني', 'الجزء التالت', 'الجزء الرابع', 'الجزء الخامس', 'الجزء السادس', 'الجزء السابع', 'الجزء التامن', 'الجزء التاسع', 'الجزء العاشر', 'الجزء الحادي عشر', 'الجزء الثاني عشر', 'الجزء التالت عشر', 'الجزء الرابع عشر']
+        const partNamesAr = ['الجزء الأول', 'الجزء التاني', 'الجزء التالت', 'الجزء الرابع', 'الجزء الخامس', 'الجزء السادس', 'الجزء السابع', 'الجزء التامن', 'الجزء التاسع', 'الجزء العاشر', 'الجزء الحادي عشر', 'الجزء الثاني عشر', 'الجزء التالت عشر', 'الجزء الرابع عشر', 'الجزء الخامس عشر']
         allParts.forEach((part, i) => {
           text += `✅ ${partNamesAr[i]}: ${partScores[i]}/${part.length}\n`
         })
@@ -805,7 +816,7 @@ export default function Home() {
     setSelectedAnswers({})
     setMatchingSelections({})
     setFillBlankAnswers({})
-    setPartScores([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+    setPartScores([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
     setShowAnswer(false)
     setAnsweredQuestions(new Set())
     setIsCorrect(null)
@@ -1037,6 +1048,7 @@ export default function Home() {
                     { mode: 'part8' as QuizMode, num: 8, title: t.part8Title, desc: t.part8Desc, topics: t.part8Topics, count: quizPart8.length, shine: true, color: colors.gold, grad: [colors.gold, colors.secondary], part: quizPart8 },
                     { mode: 'part9' as QuizMode, num: 9, title: t.part9Title, desc: t.part9Desc, topics: t.part9Topics, count: quizPart9.length, shine: true, color: colors.gold, grad: [colors.gold, colors.secondary], part: quizPart9 },
                     { mode: 'part14' as QuizMode, num: 14, title: t.part14Title, desc: t.part14Desc, topics: t.part14Topics, count: quizPart14.length, shine: true, color: colors.gold, grad: [colors.gold, colors.secondary], part: quizPart14 },
+                    { mode: 'part15' as QuizMode, num: 15, title: t.part15Title, desc: t.part15Desc, topics: t.part15Topics, count: quizPart15.length, shine: true, color: colors.gold, grad: [colors.gold, colors.secondary], part: quizPart15 },
                     { mode: 'part1' as QuizMode, num: 1, title: t.part1Title, desc: t.part1Desc, topics: t.part1Topics, count: quizPart1.length, shine: false, color: colors.accent, grad: [colors.accent, colors.bronze], part: quizPart1 },
                     { mode: 'part2' as QuizMode, num: 2, title: t.part2Title, desc: t.part2Desc, topics: t.part2Topics, count: quizPart2.length, shine: false, color: colors.bronze, grad: [colors.bronze, colors.accent], part: quizPart2 },
                     { mode: 'part3' as QuizMode, num: 3, title: t.part3Title, desc: t.part3Desc, topics: t.part3Topics, count: quizPart3.length, shine: false, color: colors.bronze, grad: [colors.bronze, colors.accent], part: quizPart3 },
@@ -1400,6 +1412,7 @@ export default function Home() {
                       { label: t.part12, score: partScores[11], total: quizPart12.length, color: colors.primary },
                       { label: t.part13, score: partScores[12], total: quizPart13.length, color: colors.accent },
                       { label: t.part14, score: partScores[13], total: quizPart14.length, color: colors.gold },
+                      { label: t.part15, score: partScores[14], total: quizPart15.length, color: colors.gold },
                     ].map((row, i) => (
                       <div key={i} className="flex justify-between items-center p-3 rounded-xl bg-stone-200/50">
                         <span className="text-stone-600">{row.label}</span>
@@ -1524,7 +1537,7 @@ export default function Home() {
                   className="text-white px-3 py-1 text-xs font-semibold rounded-full shadow-md"
                   style={{ background: `linear-gradient(135deg, ${colors.accent}, ${colors.gold})` }}
                 >
-                  {quizMode === 'all' ? t.modeAll : [t.modePart1, t.modePart2, t.modePart3, t.modePart4, t.modePart5, t.modePart6, t.modePart7, t.modePart8, t.modePart9, t.modePart10, t.modePart11, t.modePart12, t.modePart13, t.modePart14][modePartIndex]}
+                  {quizMode === 'all' ? t.modeAll : [t.modePart1, t.modePart2, t.modePart3, t.modePart4, t.modePart5, t.modePart6, t.modePart7, t.modePart8, t.modePart9, t.modePart10, t.modePart11, t.modePart12, t.modePart13, t.modePart14, t.modePart15][modePartIndex]}
                 </Badge>
               </div>
               

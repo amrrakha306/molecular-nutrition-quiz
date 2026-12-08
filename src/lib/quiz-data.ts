@@ -5207,3 +5207,2579 @@ export const quizPart14: Question[] = [
     explanationAr: "Nucleic acid extraction consists of three major processes: isolation, purification, and concentration. (Lesson 4: Microchip & PCR, slide 4)"
   }
 ]
+
+
+// ═══════════════════════════════════════════════════════════════
+// الجزء 15: أسئلة الشفوي المحتملة — 8 امتحانات سابقة (فاينل + ميدتيرم)
+// ═══════════════════════════════════════════════════════════════
+
+export const quizPart15: Question[] = [
+
+  {
+    id: 1,
+    question: "…… is a basic understanding of the digestion, absorption, and metabolism of nutrients.",
+    questionAr: "…… is a basic understanding of the digestion, absorption, and metabolism of nutrients.",
+    type: 'multiple-choice',
+    options: ["Molecular nutrition", "Molecular biology", "Clinical Nutrition", "Community nutrition"],
+    optionsAr: ["Molecular nutrition", "Molecular biology", "Clinical Nutrition", "Community nutrition"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “Molecular nutrition: basic understanding of the digestion, absorption, and metabolism of nutrients:-”",
+    explanationAr: "(Lecture 1): “Molecular nutrition: basic understanding of the digestion, absorption, and metabolism of nutrients:-”"
+  },
+
+  {
+    id: 2,
+    question: "…… depends on adding a healthy gene, removing or modifying the defective gene, to completely treat diseases of genetic origin.",
+    questionAr: "…… depends on adding a healthy gene, removing or modifying the defective gene, to completely treat diseases of genetic origin.",
+    type: 'multiple-choice',
+    options: ["Radiation therapy", "Psychotherapy", "Chemotherapy", "Gene therapy"],
+    optionsAr: ["Radiation therapy", "Psychotherapy", "Chemotherapy", "Gene therapy"],
+    correctAnswer: 3,
+    explanation: "(Lecture 1): “Gene therapy depends on adding a healthy gene, removing or modifying the defective gene, to completely treat diseases of genetic origin.”",
+    explanationAr: "(Lecture 1): “Gene therapy depends on adding a healthy gene, removing or modifying the defective gene, to completely treat diseases of genetic origin.”"
+  },
+
+  {
+    id: 3,
+    question: "VDR is a transcription factor and regulates more than …… genes that are involved in the control of calcium homeostasis, bone formation, and cellular growth.",
+    questionAr: "VDR is a transcription factor and regulates more than …… genes that are involved in the control of calcium homeostasis, bone formation, and cellular growth.",
+    type: 'multiple-choice',
+    options: ["10", "100", "1000", "10000"],
+    optionsAr: ["10", "100", "1000", "10000"],
+    correctAnswer: 2,
+    explanation: "(Lecture 4): “VDR is a transcription factor and regulates more than 1000 genes that are involved in the control of calcium homeostasis, bone formation, innate and adaptive immunity and cellular growth.”",
+    explanationAr: "(Lecture 4): “VDR is a transcription factor and regulates more than 1000 genes that are involved in the control of calcium homeostasis, bone formation, innate and adaptive immunity and cellular growth.”"
+  },
+
+  {
+    id: 4,
+    question: "The two major nutrients consumed by cancer cells are the amino acid …… and glucose.",
+    questionAr: "The two major nutrients consumed by cancer cells are the amino acid …… and glucose.",
+    type: 'multiple-choice',
+    options: ["arginine", "alanine", "tyrosine", "glutamine"],
+    optionsAr: ["arginine", "alanine", "tyrosine", "glutamine"],
+    correctAnswer: 3,
+    explanation: "(Lecture 3, Fig. 21): “The two major nutrients consumed by cancer cells are the amino acid glutamine and glucose, which provide precursors for (i) nucleotides, (ii) the amino acids serine and glycine and (iii) lipids.”",
+    explanationAr: "(Lecture 3, Fig. 21): “The two major nutrients consumed by cancer cells are the amino acid glutamine and glucose, which provide precursors for (i) nucleotides, (ii) the amino acids serine and glycine and (iii) lipids.”"
+  },
+
+  {
+    id: 5,
+    question: "Hypopigmentation is common in patients Phenylketonuria (PKU) because melanin formation starts with hydroxylation of …..",
+    questionAr: "Hypopigmentation is common in patients Phenylketonuria (PKU) because melanin formation starts with hydroxylation of …..",
+    type: 'multiple-choice',
+    options: ["valine", "tryptophan", "phenylalanine", "tyrosine"],
+    optionsAr: ["valine", "tryptophan", "phenylalanine", "tyrosine"],
+    correctAnswer: 3,
+    explanation: "(Lecture 3): “…because melanin formation starts with hydroxylation of tyrosine, a process inhibited by high levels of phenylalanine in PKU.”",
+    explanationAr: "(Lecture 3): “…because melanin formation starts with hydroxylation of tyrosine, a process inhibited by high levels of phenylalanine in PKU.”"
+  },
+
+  {
+    id: 6,
+    question: "The …… (also known as the calcitriol receptor) is a member of the nuclear receptor family of transcription factors.",
+    questionAr: "The …… (also known as the calcitriol receptor) is a member of the nuclear receptor family of transcription factors.",
+    type: 'multiple-choice',
+    options: ["pregnane x receptor", "liver x receptor β,α", "farnesoid x receptor", "vitamin D receptor"],
+    optionsAr: ["pregnane x receptor", "liver x receptor β,α", "farnesoid x receptor", "vitamin D receptor"],
+    correctAnswer: 3,
+    explanation: "(Lecture 4): “The vitamin D receptor (VDR also known as the calcitriol receptor) is a member of the nuclear receptor family of transcription factors.”",
+    explanationAr: "(Lecture 4): “The vitamin D receptor (VDR also known as the calcitriol receptor) is a member of the nuclear receptor family of transcription factors.”"
+  },
+
+  {
+    id: 7,
+    question: "…… includes gene expression, signal transduction, and covalent modifications of proteins.",
+    questionAr: "…… includes gene expression, signal transduction, and covalent modifications of proteins.",
+    type: 'multiple-choice',
+    options: ["Molecular nutrition", "Molecular biology", "Clinical Nutrition", "Community nutrition"],
+    optionsAr: ["Molecular nutrition", "Molecular biology", "Clinical Nutrition", "Community nutrition"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “Molecular nutrition has emerged as a new area in nutritional science… These include gene expression, signal transduction, and covalent modifications of proteins.”",
+    explanationAr: "(Lecture 1): “Molecular nutrition has emerged as a new area in nutritional science… These include gene expression, signal transduction, and covalent modifications of proteins.”"
+  },
+
+  {
+    id: 8,
+    question: "…… is defined as a disease, in which the normal control of cell division is lost, so that an individual cell multiplies inappropriately to form a primary tumor.",
+    questionAr: "…… is defined as a disease, in which the normal control of cell division is lost, so that an individual cell multiplies inappropriately to form a primary tumor.",
+    type: 'multiple-choice',
+    options: ["Cancer", "Obesity", "Diabetes", "Hypertension"],
+    optionsAr: ["Cancer", "Obesity", "Diabetes", "Hypertension"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3): “Cancer is defined as a disease, in which the normal control of cell division is lost, so that an individual cell multiplies inappropriately to form a primary tumor.”",
+    explanationAr: "(Lecture 3): “Cancer is defined as a disease, in which the normal control of cell division is lost, so that an individual cell multiplies inappropriately to form a primary tumor.”"
+  },
+
+  {
+    id: 9,
+    question: "An individual's nutrition-related health condition is a complex function of their ……. and lifelong dietary exposure.",
+    questionAr: "An individual's nutrition-related health condition is a complex function of their ……. and lifelong dietary exposure.",
+    type: 'multiple-choice',
+    options: ["genotype", "genome", "gene", "nucleotides"],
+    optionsAr: ["genotype", "genome", "gene", "nucleotides"],
+    correctAnswer: 1,
+    explanation: "(Lecture 2, Fig. 3): “Recognition that an individuals nutrition-related health condition is a complex function of their genome and lifelong dietary exposure (Fig. 3).” The figure: health status = ∫ (conception → now) exposure × genome.",
+    explanationAr: "(Lecture 2, Fig. 3): “Recognition that an individuals nutrition-related health condition is a complex function of their genome and lifelong dietary exposure (Fig. 3).” The figure: health status = ∫ (conception → now) exposure × genome."
+  },
+
+  {
+    id: 10,
+    question: "The salivary enzyme amylase, encoded by a cluster of ……. genes on chromosome 1, is the central human protein that hydrolyzes starch.",
+    questionAr: "The salivary enzyme amylase, encoded by a cluster of ……. genes on chromosome 1, is the central human protein that hydrolyzes starch.",
+    type: 'multiple-choice',
+    options: ["MCM6", "LCT", "AMY1", "ADH"],
+    optionsAr: ["MCM6", "LCT", "AMY1", "ADH"],
+    correctAnswer: 2,
+    explanation: "(Lecture 4): “The salivary enzyme amylase, encoded by a cluster of AMY1 genes on chromosome 1, is the central human protein that hydrolyzes starch.”",
+    explanationAr: "(Lecture 4): “The salivary enzyme amylase, encoded by a cluster of AMY1 genes on chromosome 1, is the central human protein that hydrolyzes starch.”"
+  },
+
+  {
+    id: 11,
+    question: "…… diseases result from the interaction of several genes with each other, in addition to external factors such as nutrition.",
+    questionAr: "…… diseases result from the interaction of several genes with each other, in addition to external factors such as nutrition.",
+    type: 'multiple-choice',
+    options: ["Chronic", "Hereditary", "Genetic", "Deficiency"],
+    optionsAr: ["Chronic", "Hereditary", "Genetic", "Deficiency"],
+    correctAnswer: 0,
+    explanation: "(Lecture 2): “These diseases, despite their genetic origin, do not occur due to a single genetic mutation, but rather as a result of the interaction of several genes with each other, in addition to external factors such as nutrition, lifestyle and the surrounding environment.” (the diseases = chronic diseases such as heart disease, diabetes, obesity and cancer)",
+    explanationAr: "(Lecture 2): “These diseases, despite their genetic origin, do not occur due to a single genetic mutation, but rather as a result of the interaction of several genes with each other, in addition to external factors such as nutrition, lifestyle and the surrounding environment.” (the diseases = chronic diseases such as heart disease, diabetes, obesity and cancer)"
+  },
+
+  {
+    id: 12,
+    question: "Phenylketonuria (PKU) is an autosomal recessive disease that is typically caused by a deficiency of …… hydroxylase.",
+    questionAr: "Phenylketonuria (PKU) is an autosomal recessive disease that is typically caused by a deficiency of …… hydroxylase.",
+    type: 'multiple-choice',
+    options: ["threonine", "phenylalanine", "tryptophan", "valine"],
+    optionsAr: ["threonine", "phenylalanine", "tryptophan", "valine"],
+    correctAnswer: 1,
+    explanation: "(Lecture 3): “Phenylketonuria (PKU) is an autosomal recessive disease that is typically caused by a deficiency of phenylalanine hydroxylase (PAH).”",
+    explanationAr: "(Lecture 3): “Phenylketonuria (PKU) is an autosomal recessive disease that is typically caused by a deficiency of phenylalanine hydroxylase (PAH).”"
+  },
+
+  {
+    id: 13,
+    question: "The number of copies of the AMY1 gene varies among human individuals, and it can be up to ……. copies per haploid genome.",
+    questionAr: "The number of copies of the AMY1 gene varies among human individuals, and it can be up to ……. copies per haploid genome.",
+    type: 'multiple-choice',
+    options: ["six", "seven", "eight", "nine"],
+    optionsAr: ["six", "seven", "eight", "nine"],
+    correctAnswer: 3,
+    explanation: "(Lecture 4): “…(it can be up to nine copies per haploid genome) and directly correlates with enzyme concentrations.”",
+    explanationAr: "(Lecture 4): “…(it can be up to nine copies per haploid genome) and directly correlates with enzyme concentrations.”"
+  },
+
+  {
+    id: 14,
+    question: "…… studies the effect of genetic makeup on the body's ability to metabolize various nutrients in a manner that varies from person to person.",
+    questionAr: "…… studies the effect of genetic makeup on the body's ability to metabolize various nutrients in a manner that varies from person to person.",
+    type: 'multiple-choice',
+    options: ["Nutrigenomics", "Nutrigenetics", "Epigenetics", "Omics"],
+    optionsAr: ["Nutrigenomics", "Nutrigenetics", "Epigenetics", "Omics"],
+    correctAnswer: 1,
+    explanation: "(Lecture 2): “This specialization studies the effect of genetic makeup on the body's ability to metabolize various nutrients, in a manner that varies from person to person.” (the effect of genetics on nutrition) and “Nutrigenetics to know the influence of genetic variations in the organism response to nutrients”.",
+    explanationAr: "(Lecture 2): “This specialization studies the effect of genetic makeup on the body's ability to metabolize various nutrients, in a manner that varies from person to person.” (the effect of genetics on nutrition) and “Nutrigenetics to know the influence of genetic variations in the organism response to nutrients”."
+  },
+
+  {
+    id: 15,
+    question: "Genetic testing can reveal the causal mutation in patients Phenylketonuria (PKU) either on the PAH gene or …. gene.",
+    questionAr: "Genetic testing can reveal the causal mutation in patients Phenylketonuria (PKU) either on the PAH gene or …. gene.",
+    type: 'multiple-choice',
+    options: ["BH4", "MCM6", "AMY1", "LCT"],
+    optionsAr: ["BH4", "MCM6", "AMY1", "LCT"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3): “Genetic testing can reveal the causal mutation either on the PAH gene or BH4 gene.”",
+    explanationAr: "(Lecture 3): “Genetic testing can reveal the causal mutation either on the PAH gene or BH4 gene.”"
+  },
+
+  {
+    id: 16,
+    question: "In humans, the vitamin D receptor is encoded by the VDR gene located on chromosome ………..",
+    questionAr: "In humans, the vitamin D receptor is encoded by the VDR gene located on chromosome ………..",
+    type: 'multiple-choice',
+    options: ["11q13", "12q13", "13q12", "13q21"],
+    optionsAr: ["11q13", "12q13", "13q12", "13q21"],
+    correctAnswer: 1,
+    explanation: "(Lecture 4): “In humans, the vitamin D receptor is encoded by the VDR gene located on chromosome 12q13.”",
+    explanationAr: "(Lecture 4): “In humans, the vitamin D receptor is encoded by the VDR gene located on chromosome 12q13.”"
+  },
+
+  {
+    id: 17,
+    question: "Humans with light skin pigmentation have skin with high amounts of eumelanin and possess higher melanosomes than humans with dark skin pigmentation.",
+    questionAr: "Humans with light skin pigmentation have skin with high amounts of eumelanin and possess higher melanosomes than humans with dark skin pigmentation.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(Lecture 4): “Humans with light skin pigmentation have skin with low amounts of eumelanin and possess fewer melanosomes than humans with dark skin pigmentation.”",
+    explanationAr: "(Lecture 4): “Humans with light skin pigmentation have skin with low amounts of eumelanin and possess fewer melanosomes than humans with dark skin pigmentation.”"
+  },
+
+  {
+    id: 18,
+    question: "The science of the effect of nutrition on genetics is built on three branches: DNA transcription, protein structure and functions, and metabolism.",
+    questionAr: "The science of the effect of nutrition on genetics is built on three branches: DNA transcription, protein structure and functions, and metabolism.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “The science of the effect of nutrition on genetics is built on three branches: DNA transcription, protein structure and functions, and metabolism.”",
+    explanationAr: "(Lecture 4): “The science of the effect of nutrition on genetics is built on three branches: DNA transcription, protein structure and functions, and metabolism.”"
+  },
+
+  {
+    id: 19,
+    question: "…… has emerged as a new area in nutritional science following both advances in molecular biology and requirements for explaining the organism's responses to nutrients at a molecular level.",
+    questionAr: "…… has emerged as a new area in nutritional science following both advances in molecular biology and requirements for explaining the organism's responses to nutrients at a molecular level.",
+    type: 'multiple-choice',
+    options: ["Molecular nutrition", "Molecular biology", "Clinical nutrition", "Community nutrition"],
+    optionsAr: ["Molecular nutrition", "Molecular biology", "Clinical nutrition", "Community nutrition"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “Molecular nutrition has emerged as a new area in nutritional science following both advances in molecular biology and requirements for explaining the organism’s responses to nutrients at a molecular level.”",
+    explanationAr: "(Lecture 1): “Molecular nutrition has emerged as a new area in nutritional science following both advances in molecular biology and requirements for explaining the organism’s responses to nutrients at a molecular level.”"
+  },
+
+  {
+    id: 20,
+    question: "…… diets are of various types, depending on the most suitable and healthy foods for the individual's overall health.",
+    questionAr: "…… diets are of various types, depending on the most suitable and healthy foods for the individual's overall health.",
+    type: 'multiple-choice',
+    options: ["Mediterranean", "Veganism", "DNA", "Ketogenic"],
+    optionsAr: ["Mediterranean", "Veganism", "DNA", "Ketogenic"],
+    correctAnswer: 2,
+    explanation: "(Lecture 2): “DNA diets are of various types, depending on the most suitable and healthy foods for the individual’s overall health.”",
+    explanationAr: "(Lecture 2): “DNA diets are of various types, depending on the most suitable and healthy foods for the individual’s overall health.”"
+  },
+
+  {
+    id: 21,
+    question: "Hypopigmentation is common in patients Phenylketonuria (PKU) because melanin formation starts with …… of tyrosine.",
+    questionAr: "Hypopigmentation is common in patients Phenylketonuria (PKU) because melanin formation starts with …… of tyrosine.",
+    type: 'multiple-choice',
+    options: ["hydrolysis", "carboxylation", "hydroxylation", "oxidation"],
+    optionsAr: ["hydrolysis", "carboxylation", "hydroxylation", "oxidation"],
+    correctAnswer: 2,
+    explanation: "(Lecture 3): “…melanin formation starts with hydroxylation of tyrosine, a process inhibited by high levels of phenylalanine in PKU.”",
+    explanationAr: "(Lecture 3): “…melanin formation starts with hydroxylation of tyrosine, a process inhibited by high levels of phenylalanine in PKU.”"
+  },
+
+  {
+    id: 22,
+    question: "…… affect transcription of genes that inhibit tumor growth.",
+    questionAr: "…… affect transcription of genes that inhibit tumor growth.",
+    type: 'multiple-choice',
+    options: ["Vitamins", "Minerals", "Fats", "Polyphenols"],
+    optionsAr: ["Vitamins", "Minerals", "Fats", "Polyphenols"],
+    correctAnswer: 3,
+    explanation: "(Lecture 3): “Several studies have shown that polyphenols have an effect on transcription of genes that inhibit tumor growth, and inhibit genes that lead to the spread of tumors from one place to another.”",
+    explanationAr: "(Lecture 3): “Several studies have shown that polyphenols have an effect on transcription of genes that inhibit tumor growth, and inhibit genes that lead to the spread of tumors from one place to another.”"
+  },
+
+  {
+    id: 23,
+    question: "…… studies the interaction of food with genes that cause chronic diseases, such as obesity.",
+    questionAr: "…… studies the interaction of food with genes that cause chronic diseases, such as obesity.",
+    type: 'multiple-choice',
+    options: ["Nutrigenomics", "Epigenetics", "Nutrigenetics", "omics"],
+    optionsAr: ["Nutrigenomics", "Epigenetics", "Nutrigenetics", "omics"],
+    correctAnswer: 0,
+    explanation: "(Lecture 2): “This specialization studies the interaction of the food we eat with genes that cause chronic diseases, such as heart disease, diabetes, obesity and cancer diseases…” (under “The effect of nutrition on genes”; “nutrigenomics studies the effect of nutrients on DNA and gene expression”).",
+    explanationAr: "(Lecture 2): “This specialization studies the interaction of the food we eat with genes that cause chronic diseases, such as heart disease, diabetes, obesity and cancer diseases…” (under “The effect of nutrition on genes”; “nutrigenomics studies the effect of nutrients on DNA and gene expression”)."
+  },
+
+  {
+    id: 24,
+    question: "…… is a transcription factor and regulates more than 1000 genes that are involved in the control of calcium homeostasis, bone formation, and cellular growth.",
+    questionAr: "…… is a transcription factor and regulates more than 1000 genes that are involved in the control of calcium homeostasis, bone formation, and cellular growth.",
+    type: 'multiple-choice',
+    options: ["pregnane x receptor", "liver x receptor β,α", "farnesoid x receptor", "vitamin D receptor"],
+    optionsAr: ["pregnane x receptor", "liver x receptor β,α", "farnesoid x receptor", "vitamin D receptor"],
+    correctAnswer: 3,
+    explanation: "(Lecture 4): “1,25(OH) 2 D 3 acts as a specific ligand of the nuclear receptor VDR. VDR is a transcription factor and regulates more than 1000 genes…”",
+    explanationAr: "(Lecture 4): “1,25(OH) 2 D 3 acts as a specific ligand of the nuclear receptor VDR. VDR is a transcription factor and regulates more than 1000 genes…”"
+  },
+
+  {
+    id: 25,
+    question: "…… science links genetics with the external environmental factors that affect them.",
+    questionAr: "…… science links genetics with the external environmental factors that affect them.",
+    type: 'multiple-choice',
+    options: ["Genetic", "Epigenetic", "Geology", "Zoology"],
+    optionsAr: ["Genetic", "Epigenetic", "Geology", "Zoology"],
+    correctAnswer: 1,
+    explanation: "(Lecture 1): “This is what is studied by epigenetic science, or epigenetics, which links our genetics with external environmental influences…”",
+    explanationAr: "(Lecture 1): “This is what is studied by epigenetic science, or epigenetics, which links our genetics with external environmental influences…”"
+  },
+
+  {
+    id: 26,
+    question: "Serum analysis of phenylalanine is the initial step in screening patients for Phenylketonuria (PKU) and levels above > ……. mcmol/L are suspicious.",
+    questionAr: "Serum analysis of phenylalanine is the initial step in screening patients for Phenylketonuria (PKU) and levels above > ……. mcmol/L are suspicious.",
+    type: 'multiple-choice',
+    options: ["12", "21", "1.2", "120"],
+    optionsAr: ["12", "21", "1.2", "120"],
+    correctAnswer: 3,
+    explanation: "(Lecture 3): “Serum analysis of phenylalanine is the initial step in screening patients for PKU. Levels above > 120 mcmol/L are suspicious.”",
+    explanationAr: "(Lecture 3): “Serum analysis of phenylalanine is the initial step in screening patients for PKU. Levels above > 120 mcmol/L are suspicious.”"
+  },
+
+  {
+    id: 27,
+    question: "…… is considered promising in treating many diseases, especially genetic monogenic diseases, especially hemophilia.",
+    questionAr: "…… is considered promising in treating many diseases, especially genetic monogenic diseases, especially hemophilia.",
+    type: 'multiple-choice',
+    options: ["Radiation therapy", "Psychotherapy", "Chemotherapy", "Gene therapy"],
+    optionsAr: ["Radiation therapy", "Psychotherapy", "Chemotherapy", "Gene therapy"],
+    correctAnswer: 3,
+    explanation: "(Lecture 1): “Gene therapy is considered promising in the treatment of a large number of diseases, especially genetic monogenic diseases… especially cystic fibrosis, hemophilia, and some cancerous diseases.”",
+    explanationAr: "(Lecture 1): “Gene therapy is considered promising in the treatment of a large number of diseases, especially genetic monogenic diseases… especially cystic fibrosis, hemophilia, and some cancerous diseases.”"
+  },
+
+  {
+    id: 28,
+    question: "…… aims to describe, characterize, and integrate these interactions between diet and gene expression genome-wide.",
+    questionAr: "…… aims to describe, characterize, and integrate these interactions between diet and gene expression genome-wide.",
+    type: 'multiple-choice',
+    options: ["Nutrigenomics", "Epigenetics", "Nutrigenetics", "omics"],
+    optionsAr: ["Nutrigenomics", "Epigenetics", "Nutrigenetics", "omics"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “Nutrigenomics aims to describe, characterize and integrate these interactions between diet and gene expression genome-wide.”",
+    explanationAr: "(Lecture 4): “Nutrigenomics aims to describe, characterize and integrate these interactions between diet and gene expression genome-wide.”"
+  },
+
+  {
+    id: 29,
+    question: "Health status is a result of the interaction of environment (of which diet is a major part) and ……..",
+    questionAr: "Health status is a result of the interaction of environment (of which diet is a major part) and ……..",
+    type: 'multiple-choice',
+    options: ["genotype", "genome", "gene", "nucleotides"],
+    optionsAr: ["genotype", "genome", "gene", "nucleotides"],
+    correctAnswer: 1,
+    explanation: "(Lecture 2, Fig. 3): “Fig. 3 Although it is widely accepted that the health status is a result of the interaction of our environment (of which diet is a major part) and our genome.”",
+    explanationAr: "(Lecture 2, Fig. 3): “Fig. 3 Although it is widely accepted that the health status is a result of the interaction of our environment (of which diet is a major part) and our genome.”"
+  },
+
+  {
+    id: 30,
+    question: "Genetic testing can reveal the causal mutation in patients Phenylketonuria (PKU) either on the …. gene or BH4 gene.",
+    questionAr: "Genetic testing can reveal the causal mutation in patients Phenylketonuria (PKU) either on the …. gene or BH4 gene.",
+    type: 'multiple-choice',
+    options: ["MCM6", "LCT", "PAH", "AMY1"],
+    optionsAr: ["MCM6", "LCT", "PAH", "AMY1"],
+    correctAnswer: 2,
+    explanation: "(Lecture 3): “Genetic testing can reveal the causal mutation either on the PAH gene or BH4 gene.”",
+    explanationAr: "(Lecture 3): “Genetic testing can reveal the causal mutation either on the PAH gene or BH4 gene.”"
+  },
+
+  {
+    id: 31,
+    question: "Vitamin D is …….. in the liver and the kidney to its biologically most active metabolite 1,25(OH)2D3 acts as a specific ligand of the nuclear receptor vitamin D receptor.",
+    questionAr: "Vitamin D is …….. in the liver and the kidney to its biologically most active metabolite 1,25(OH)2D3 acts as a specific ligand of the nuclear receptor vitamin D receptor.",
+    type: 'multiple-choice',
+    options: ["hydrolysis", "carboxylate", "hydroxylated", "oxidated"],
+    optionsAr: ["hydrolysis", "carboxylate", "hydroxylated", "oxidated"],
+    correctAnswer: 2,
+    explanation: "(Lecture 4): “Irrespective of its origin, vitamin D is hydroxylated in the liver and the kidney to its biologically most active metabolite 1,25(OH) 2 D 3 …”",
+    explanationAr: "(Lecture 4): “Irrespective of its origin, vitamin D is hydroxylated in the liver and the kidney to its biologically most active metabolite 1,25(OH) 2 D 3 …”"
+  },
+
+  {
+    id: 32,
+    question: "Applications of ………., such as genomics, transcriptome, proteome, and metabolome, facilitated molecular nutrition understanding.",
+    questionAr: "Applications of ………., such as genomics, transcriptome, proteome, and metabolome, facilitated molecular nutrition understanding.",
+    type: 'multiple-choice',
+    options: ["molecular biology", "omics", "clinical Nutrition", "community nutrition"],
+    optionsAr: ["molecular biology", "omics", "clinical Nutrition", "community nutrition"],
+    correctAnswer: 1,
+    explanation: "(Lecture 1): “Applications of “omics”, such as genomics, transcriptome, proteome, and metabolome, facilitated molecular nutrition understanding.”",
+    explanationAr: "(Lecture 1): “Applications of “omics”, such as genomics, transcriptome, proteome, and metabolome, facilitated molecular nutrition understanding.”"
+  },
+
+  {
+    id: 33,
+    question: "…….. diets are designed as per the person's DNA details because the DNA sequences of an individual impact his health and predisposition to various diseases and health conditions.",
+    questionAr: "…….. diets are designed as per the person's DNA details because the DNA sequences of an individual impact his health and predisposition to various diseases and health conditions.",
+    type: 'multiple-choice',
+    options: ["Mediterranean", "Veganism", "DNA", "Ketogenic"],
+    optionsAr: ["Mediterranean", "Veganism", "DNA", "Ketogenic"],
+    correctAnswer: 2,
+    explanation: "(Lecture 2): “Companies have designed DNA diets as per the person’s DNA details because the DNA sequences of an individual impact his health and predisposition to various diseases and health conditions.”",
+    explanationAr: "(Lecture 2): “Companies have designed DNA diets as per the person’s DNA details because the DNA sequences of an individual impact his health and predisposition to various diseases and health conditions.”"
+  },
+
+  {
+    id: 34,
+    question: "The DNA diet plans can be recommended for all people.",
+    questionAr: "The DNA diet plans can be recommended for all people.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(Lecture 2): “The DNA diet plans cannot be recommended for all people.”",
+    explanationAr: "(Lecture 2): “The DNA diet plans cannot be recommended for all people.”"
+  },
+
+  {
+    id: 35,
+    question: "Gene-nutrient interactions are the paradigm for the interplay between the genome and the environment.",
+    questionAr: "Gene-nutrient interactions are the paradigm for the interplay between the genome and the environment.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “Gene-nutrient interactions are the paradigm for the interplay between the genome and the environment.”",
+    explanationAr: "(Lecture 1): “Gene-nutrient interactions are the paradigm for the interplay between the genome and the environment.”"
+  },
+
+  {
+    id: 36,
+    question: "Aspartame (artificial sweetener) must be avoided in phenylketonuria (PKU) patients because it contains phenylalanine.",
+    questionAr: "Aspartame (artificial sweetener) must be avoided in phenylketonuria (PKU) patients because it contains phenylalanine.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3): “Aspartame (artificial sweetener) must be avoided in PKU patients because it contains phenylalanine.”",
+    explanationAr: "(Lecture 3): “Aspartame (artificial sweetener) must be avoided in PKU patients because it contains phenylalanine.”"
+  },
+
+  {
+    id: 37,
+    question: "Light skin provides better absorption qualities of ultraviolet radiation, which helps the body to synthesize higher amounts of vitamin D for bodily processes such as calcium development.",
+    questionAr: "Light skin provides better absorption qualities of ultraviolet radiation, which helps the body to synthesize higher amounts of vitamin D for bodily processes such as calcium development.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “Light skin provides better absorption qualities of ultraviolet radiation, which helps the body to synthesize higher amounts of vitamin D for bodily processes such as calcium development.”",
+    explanationAr: "(Lecture 4): “Light skin provides better absorption qualities of ultraviolet radiation, which helps the body to synthesize higher amounts of vitamin D for bodily processes such as calcium development.”"
+  },
+
+  {
+    id: 38,
+    question: "Tetrahydrobiopterin supplementation is needed for those with malignant phenylketonuria (PKU).",
+    questionAr: "Tetrahydrobiopterin supplementation is needed for those with malignant phenylketonuria (PKU).",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3): “Tetrahydrobiopterin supplementation is needed for those with malignant PKU.”",
+    explanationAr: "(Lecture 3): “Tetrahydrobiopterin supplementation is needed for those with malignant PKU.”"
+  },
+
+  {
+    id: 39,
+    question: "The DNA diet may turn out to be a solution to all the health problems in the future.",
+    questionAr: "The DNA diet may turn out to be a solution to all the health problems in the future.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 2): “Nevertheless, the DNA diet may turn out to be a solution to all the health problems in the future.”",
+    explanationAr: "(Lecture 2): “Nevertheless, the DNA diet may turn out to be a solution to all the health problems in the future.”"
+  },
+
+  {
+    id: 40,
+    question: "Phenylketonuria (PKU) is a disease of amino acid metabolism …………",
+    questionAr: "Phenylketonuria (PKU) is a disease of amino acid metabolism …………",
+    type: 'fill-blank',
+    options: ["phenylalanine"],
+    optionsAr: ["phenylalanine"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3): “Fundamentally, is a disease of amino acid metabolism (phenylalanine).”",
+    explanationAr: "(Lecture 3): “Fundamentally, is a disease of amino acid metabolism (phenylalanine).”"
+  },
+
+  {
+    id: 41,
+    question: "The two major nutrients consumed by cancer cells are the amino acid ………… and glucose.",
+    questionAr: "The two major nutrients consumed by cancer cells are the amino acid ………… and glucose.",
+    type: 'fill-blank',
+    options: ["glutamine"],
+    optionsAr: ["glutamine"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3, Fig. 21): “The two major nutrients consumed by cancer cells are the amino acid glutamine and glucose…”",
+    explanationAr: "(Lecture 3, Fig. 21): “The two major nutrients consumed by cancer cells are the amino acid glutamine and glucose…”"
+  },
+
+  {
+    id: 42,
+    question: "For humans, it is critical to use their own vitamin D3 production pathway, which starts in the skin from …………",
+    questionAr: "For humans, it is critical to use their own vitamin D3 production pathway, which starts in the skin from …………",
+    type: 'fill-blank',
+    options: ["7-dehydrocholesterol"],
+    optionsAr: ["7-dehydrocholesterol"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “…which starts in the skin from 7- dehydrocholesterol and uses essentially the energy of UV-B radiation from sunlight (Fig. 5).”",
+    explanationAr: "(Lecture 4): “…which starts in the skin from 7- dehydrocholesterol and uses essentially the energy of UV-B radiation from sunlight (Fig. 5).”"
+  },
+
+  {
+    id: 43,
+    question: "The salivary enzyme amylase, encoded by a cluster of ……… genes on chromosome 1, is the central human protein that hydrolyzes starch.",
+    questionAr: "The salivary enzyme amylase, encoded by a cluster of ……… genes on chromosome 1, is the central human protein that hydrolyzes starch.",
+    type: 'fill-blank',
+    options: ["AMY1"],
+    optionsAr: ["AMY1"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): same as Final 2025/2026 Q10: “…encoded by a cluster of AMY1 genes on chromosome 1…”",
+    explanationAr: "(Lecture 4): same as Final 2025/2026 Q10: “…encoded by a cluster of AMY1 genes on chromosome 1…”"
+  },
+
+  {
+    id: 44,
+    question: "…… is a basic understanding of the digestion, absorption, and metabolism of nutrients.",
+    questionAr: "…… is a basic understanding of the digestion, absorption, and metabolism of nutrients.",
+    type: 'multiple-choice',
+    options: ["Molecular nutrition", "Molecular biology", "Clinical Nutrition", "Community nutrition"],
+    optionsAr: ["Molecular nutrition", "Molecular biology", "Clinical Nutrition", "Community nutrition"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “Molecular nutrition: basic understanding of the digestion, absorption, and metabolism of nutrients:-”",
+    explanationAr: "(Lecture 1): “Molecular nutrition: basic understanding of the digestion, absorption, and metabolism of nutrients:-”"
+  },
+
+  {
+    id: 45,
+    question: "Around one …… of cancer deaths are due to high body mass index.",
+    questionAr: "Around one …… of cancer deaths are due to high body mass index.",
+    type: 'multiple-choice',
+    options: ["second", "third", "fourth", "fifth"],
+    optionsAr: ["second", "third", "fourth", "fifth"],
+    correctAnswer: 1,
+    explanation: "(Lecture 3): “Around one third of cancer deaths are due to high body mass index, low fruit and vegetable intake, lack of physical activity, tobacco use and alcohol use.”",
+    explanationAr: "(Lecture 3): “Around one third of cancer deaths are due to high body mass index, low fruit and vegetable intake, lack of physical activity, tobacco use and alcohol use.”"
+  },
+
+  {
+    id: 46,
+    question: "VDR is a transcription factor and regulates more than …… genes that are involved in the control of calcium homeostasis, bone formation, and cellular growth.",
+    questionAr: "VDR is a transcription factor and regulates more than …… genes that are involved in the control of calcium homeostasis, bone formation, and cellular growth.",
+    type: 'multiple-choice',
+    options: ["10", "100", "1000", "10000"],
+    optionsAr: ["10", "100", "1000", "10000"],
+    correctAnswer: 2,
+    explanation: "(Lecture 4): “VDR is a transcription factor and regulates more than 1000 genes…”",
+    explanationAr: "(Lecture 4): “VDR is a transcription factor and regulates more than 1000 genes…”"
+  },
+
+  {
+    id: 47,
+    question: "The salivary enzyme amylase, encoded by a cluster of …… genes on chromosome 1, is the central human protein that hydrolyzes starch.",
+    questionAr: "The salivary enzyme amylase, encoded by a cluster of …… genes on chromosome 1, is the central human protein that hydrolyzes starch.",
+    type: 'multiple-choice',
+    options: ["MCM6", "LCT", "AMY1", "ADH"],
+    optionsAr: ["MCM6", "LCT", "AMY1", "ADH"],
+    correctAnswer: 2,
+    explanation: "(Lecture 4): “…encoded by a cluster of AMY1 genes on chromosome 1…”",
+    explanationAr: "(Lecture 4): “…encoded by a cluster of AMY1 genes on chromosome 1…”"
+  },
+
+  {
+    id: 48,
+    question: "…… will help nutritionists to choose a diet suitable for the genetics of people, and thus treat obesity and prevent chronic diseases.",
+    questionAr: "…… will help nutritionists to choose a diet suitable for the genetics of people, and thus treat obesity and prevent chronic diseases.",
+    type: 'multiple-choice',
+    options: ["Mediterranean", "Veganism", "Genetic", "Ketogenic"],
+    optionsAr: ["Mediterranean", "Veganism", "Genetic", "Ketogenic"],
+    correctAnswer: 2,
+    explanation: "(Genetic diet) — (Lecture 2): “The science of personal nutrition and a diet based on genetics, which varies from person to person according to our genetic differences, promises great hopes in the fight against obesity and the choice of people's diet according to their genetic map.”",
+    explanationAr: "(Genetic diet) — (Lecture 2): “The science of personal nutrition and a diet based on genetics, which varies from person to person according to our genetic differences, promises great hopes in the fight against obesity and the choice of people's diet according to their genetic map.”"
+  },
+
+  {
+    id: 49,
+    question: "…… studies the effect of genetic makeup on the body's ability to metabolize various nutrients in a manner that varies from person to person.",
+    questionAr: "…… studies the effect of genetic makeup on the body's ability to metabolize various nutrients in a manner that varies from person to person.",
+    type: 'multiple-choice',
+    options: ["Nutrigenomics", "Nutrigenetics", "Epigenetics", "Omics"],
+    optionsAr: ["Nutrigenomics", "Nutrigenetics", "Epigenetics", "Omics"],
+    correctAnswer: 1,
+    explanation: "(Lecture 2): “Nutrigenetics to know the influence of genetic variations in the organism response to nutrients…”",
+    explanationAr: "(Lecture 2): “Nutrigenetics to know the influence of genetic variations in the organism response to nutrients…”"
+  },
+
+  {
+    id: 50,
+    question: "The two major nutrients consumed by cancer cells are the amino acid …….. and glucose.",
+    questionAr: "The two major nutrients consumed by cancer cells are the amino acid …….. and glucose.",
+    type: 'multiple-choice',
+    options: ["arginine", "alanine", "tyrosine", "glutamine"],
+    optionsAr: ["arginine", "alanine", "tyrosine", "glutamine"],
+    correctAnswer: 3,
+    explanation: "(Lecture 3, Fig. 21): “The two major nutrients consumed by cancer cells are the amino acid glutamine and glucose…”",
+    explanationAr: "(Lecture 3, Fig. 21): “The two major nutrients consumed by cancer cells are the amino acid glutamine and glucose…”"
+  },
+
+  {
+    id: 51,
+    question: "Vitamin D is hydroxylated in the liver and the kidney to its biologically most active metabolite ………. acts as a specific ligand of the nuclear receptor vitamin D receptor.",
+    questionAr: "Vitamin D is hydroxylated in the liver and the kidney to its biologically most active metabolite ………. acts as a specific ligand of the nuclear receptor vitamin D receptor.",
+    type: 'multiple-choice',
+    options: ["25(OH)D", "1,25(OH)3D2", "1,25(OH)2 D 3", "1,25(OH) 2 D"],
+    optionsAr: ["25(OH)D", "1,25(OH)3D2", "1,25(OH)2 D 3", "1,25(OH) 2 D"],
+    correctAnswer: 2,
+    explanation: "(Lecture 4): “…hydroxylated in the liver and the kidney to its biologically most active metabolite 1,25(OH) 2 D 3 …”",
+    explanationAr: "(Lecture 4): “…hydroxylated in the liver and the kidney to its biologically most active metabolite 1,25(OH) 2 D 3 …”"
+  },
+
+  {
+    id: 52,
+    question: "The …….. (also known as the calcitriol receptor) is a member of the nuclear receptor family of transcription factors.",
+    questionAr: "The …….. (also known as the calcitriol receptor) is a member of the nuclear receptor family of transcription factors.",
+    type: 'multiple-choice',
+    options: ["pregnane x receptor", "liver x receptor β,α", "farnesoid x receptor", "vitamin D receptor"],
+    optionsAr: ["pregnane x receptor", "liver x receptor β,α", "farnesoid x receptor", "vitamin D receptor"],
+    correctAnswer: 3,
+    explanation: "(Lecture 4): “The vitamin D receptor (VDR also known as the calcitriol receptor)…”",
+    explanationAr: "(Lecture 4): “The vitamin D receptor (VDR also known as the calcitriol receptor)…”"
+  },
+
+  {
+    id: 53,
+    question: "…… is defined as a disease, in which the normal control of cell division is lost, so that an individual cell multiplies inappropriately to form a primary tumor.",
+    questionAr: "…… is defined as a disease, in which the normal control of cell division is lost, so that an individual cell multiplies inappropriately to form a primary tumor.",
+    type: 'multiple-choice',
+    options: ["Cancer", "Obesity", "Diabetes", "Hypertension"],
+    optionsAr: ["Cancer", "Obesity", "Diabetes", "Hypertension"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3): “Cancer is defined as a disease, in which the normal control of cell division is lost…” True/False",
+    explanationAr: "(Lecture 3): “Cancer is defined as a disease, in which the normal control of cell division is lost…” True/False"
+  },
+
+  {
+    id: 54,
+    question: "In humans, the vitamin D receptor is encoded by the VDR gene located on chromosome 12q13.",
+    questionAr: "In humans, the vitamin D receptor is encoded by the VDR gene located on chromosome 12q13.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “In humans, the vitamin D receptor is encoded by the VDR gene located on chromosome 12q13.”",
+    explanationAr: "(Lecture 4): “In humans, the vitamin D receptor is encoded by the VDR gene located on chromosome 12q13.”"
+  },
+
+  {
+    id: 55,
+    question: "Vitamin D is a macronutrient that can be obtained in its D3 form from fatty fish, or as D2 from plants or fungi.",
+    questionAr: "Vitamin D is a macronutrient that can be obtained in its D3 form from fatty fish, or as D2 from plants or fungi.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(Lecture 4): “Vitamin D is a micronutrient that can be obtained in its D 3 from animals, such as fatty fish, or as D 2 from plants or fungi (Fig. 5).”",
+    explanationAr: "(Lecture 4): “Vitamin D is a micronutrient that can be obtained in its D 3 from animals, such as fatty fish, or as D 2 from plants or fungi (Fig. 5).”"
+  },
+
+  {
+    id: 56,
+    question: "When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.",
+    questionAr: "When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.”",
+    explanationAr: "(Lecture 4): “When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.”"
+  },
+
+  {
+    id: 57,
+    question: "Molecular nutrition helped address fundamental questions of health and provided exquisite mechanistic explanations of the cause and effect.",
+    questionAr: "Molecular nutrition helped address fundamental questions of health and provided exquisite mechanistic explanations of the cause and effect.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “… molecular nutrition helped address fundamental questions of health and provided exquisite mechanistic explanations of the cause and effect.”",
+    explanationAr: "(Lecture 1): “… molecular nutrition helped address fundamental questions of health and provided exquisite mechanistic explanations of the cause and effect.”"
+  },
+
+  {
+    id: 58,
+    question: "The science of the effect of food on genetics helps nutritionists know that a person's response to food depends on his genetic makeup, which helps prevent disease.",
+    questionAr: "The science of the effect of food on genetics helps nutritionists know that a person's response to food depends on his genetic makeup, which helps prevent disease.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “The science of the effect of food on genetics helps nutritionists know that a person's response to food depends on his genetic makeup, which helps prevent disease.”",
+    explanationAr: "(Lecture 4): “The science of the effect of food on genetics helps nutritionists know that a person's response to food depends on his genetic makeup, which helps prevent disease.”"
+  },
+
+  {
+    id: 59,
+    question: "Nutrients change gene expression either through gene regulation, signal transduction, protein synthesis, and functions.",
+    questionAr: "Nutrients change gene expression either through gene regulation, signal transduction, protein synthesis, and functions.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “Several studies have demonstrated that nutrients change gene expression either through gene regulation, signal transduction, protein synthesis and functions.” Complete",
+    explanationAr: "(Lecture 4): “Several studies have demonstrated that nutrients change gene expression either through gene regulation, signal transduction, protein synthesis and functions.” Complete"
+  },
+
+  {
+    id: 60,
+    question: "Applications of ……, such as genomics, transcriptome, proteome, and metabolome, facilitated molecular nutrition understanding.",
+    questionAr: "Applications of ……, such as genomics, transcriptome, proteome, and metabolome, facilitated molecular nutrition understanding.",
+    type: 'fill-blank',
+    options: ["Omics"],
+    optionsAr: ["Omics"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “Applications of “omics”, such as genomics, transcriptome, proteome, and metabolome, facilitated molecular nutrition understanding.”",
+    explanationAr: "(Lecture 1): “Applications of “omics”, such as genomics, transcriptome, proteome, and metabolome, facilitated molecular nutrition understanding.”"
+  },
+
+  {
+    id: 61,
+    question: "…… science investigates the functional (not formative) changes that occur in the genes that do not involve a change in the nucleotides of the DNA chain.",
+    questionAr: "…… science investigates the functional (not formative) changes that occur in the genes that do not involve a change in the nucleotides of the DNA chain.",
+    type: 'fill-blank',
+    options: ["Epigenomics"],
+    optionsAr: ["Epigenomics"],
+    correctAnswer: 0,
+    explanation: "(epigenetic) — (Lecture 1): “This science investigates the functional (not the formative) changes that occur in the genes that do not involve a change in the nucleotides of the DNA chain.”",
+    explanationAr: "(epigenetic) — (Lecture 1): “This science investigates the functional (not the formative) changes that occur in the genes that do not involve a change in the nucleotides of the DNA chain.”"
+  },
+
+  {
+    id: 62,
+    question: "An individual's nutrition-related health condition is a complex function of their ……. and lifelong dietary exposure.",
+    questionAr: "An individual's nutrition-related health condition is a complex function of their ……. and lifelong dietary exposure.",
+    type: 'fill-blank',
+    options: ["genome"],
+    optionsAr: ["genome"],
+    correctAnswer: 0,
+    explanation: "(Lecture 2): same as Final 2025/2026",
+    explanationAr: "(Lecture 2): same as Final 2025/2026"
+  },
+
+  {
+    id: 63,
+    question: "The number of copies of the AMY1 gene varies among human individuals, and it can be up to ….. copies per haploid genome.",
+    questionAr: "The number of copies of the AMY1 gene varies among human individuals, and it can be up to ….. copies per haploid genome.",
+    type: 'fill-blank',
+    options: ["nine"],
+    optionsAr: ["nine"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “(it can be up to nine copies per haploid genome)”",
+    explanationAr: "(Lecture 4): “(it can be up to nine copies per haploid genome)”"
+  },
+
+  {
+    id: 64,
+    question: "……… the active form of vitamin D, 1,25-(OH)2 binds to vitamin D receptor.",
+    questionAr: "……… the active form of vitamin D, 1,25-(OH)2 binds to vitamin D receptor.",
+    type: 'fill-blank',
+    options: ["Calcitriol"],
+    optionsAr: ["Calcitriol"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “Calcitriol (the active form of vitamin D, 1,25-(OH)2vitamin D3) binds to VDR…”",
+    explanationAr: "(Lecture 4): “Calcitriol (the active form of vitamin D, 1,25-(OH)2vitamin D3) binds to VDR…”"
+  },
+
+  {
+    id: 65,
+    question: "Vitamin D is hydroxylated in the liver and the kidney to its biologically most active metabolite ………… acts as a specific ligand of the nuclear receptor VDR.",
+    questionAr: "Vitamin D is hydroxylated in the liver and the kidney to its biologically most active metabolite ………… acts as a specific ligand of the nuclear receptor VDR.",
+    type: 'multiple-choice',
+    options: ["25(OH)D", "1,25(OH)3D2", "1,25(OH) 2 D 3", "1,25(OH) 2 D"],
+    optionsAr: ["25(OH)D", "1,25(OH)3D2", "1,25(OH) 2 D 3", "1,25(OH) 2 D"],
+    correctAnswer: 2,
+    explanation: "(Lecture 4): “…biologically most active metabolite 1,25(OH) 2 D 3, which acts as a high- affinity ligand to the nuclear receptor VDR.”",
+    explanationAr: "(Lecture 4): “…biologically most active metabolite 1,25(OH) 2 D 3, which acts as a high- affinity ligand to the nuclear receptor VDR.”"
+  },
+
+  {
+    id: 66,
+    question: "Genetic modification became solution to treat many …………. diseases by adding a healthy gene or removing the defective gene.",
+    questionAr: "Genetic modification became solution to treat many …………. diseases by adding a healthy gene or removing the defective gene.",
+    type: 'multiple-choice',
+    options: ["genetic", "chronic", "hereditary", "deficiency"],
+    optionsAr: ["genetic", "chronic", "hereditary", "deficiency"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “…genetic modification is within a stone's throw, which promises a viable solution to treat many genetic diseases by adding a healthy gene or removing the defective gene.”",
+    explanationAr: "(Lecture 1): “…genetic modification is within a stone's throw, which promises a viable solution to treat many genetic diseases by adding a healthy gene or removing the defective gene.”"
+  },
+
+  {
+    id: 67,
+    question: "In Phenylketonuria the enzyme …………….. hydroxylase is absent, and too much phenylalanine accumulates in the body causing mental retardation in newborns.",
+    questionAr: "In Phenylketonuria the enzyme …………….. hydroxylase is absent, and too much phenylalanine accumulates in the body causing mental retardation in newborns.",
+    type: 'multiple-choice',
+    options: ["phenylalanine", "arginine", "threonine", "Lysine"],
+    optionsAr: ["phenylalanine", "arginine", "threonine", "Lysine"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3): “The lack of phenylalanine hydroxylase activity will lead to increased phenylalanine in the body…”",
+    explanationAr: "(Lecture 3): “The lack of phenylalanine hydroxylase activity will lead to increased phenylalanine in the body…”"
+  },
+
+  {
+    id: 68,
+    question: "………….. which links our genetics with external environmental influences, and examines the functional changes.",
+    questionAr: "………….. which links our genetics with external environmental influences, and examines the functional changes.",
+    type: 'multiple-choice',
+    options: ["Genomics", "Epigenetics", "Proteomics", "Omics"],
+    optionsAr: ["Genomics", "Epigenetics", "Proteomics", "Omics"],
+    correctAnswer: 1,
+    explanation: "(Lecture 1): “…epigenetic science, or epigenetics, which links our genetics with external environmental influences, and examines the functional changes…”",
+    explanationAr: "(Lecture 1): “…epigenetic science, or epigenetics, which links our genetics with external environmental influences, and examines the functional changes…”"
+  },
+
+  {
+    id: 69,
+    question: "Vitamin ………….. affects all genes with its activity related to the manufacture of purine and premen are the nitrogenous bases in the body.",
+    questionAr: "Vitamin ………….. affects all genes with its activity related to the manufacture of purine and premen are the nitrogenous bases in the body.",
+    type: 'multiple-choice',
+    options: ["B1", "B2", "B6", "B12"],
+    optionsAr: ["B1", "B2", "B6", "B12"],
+    correctAnswer: 2,
+    explanation: "(Lecture 3): “…vitamin “B6” affects all genes with its activity related to the manufacture of purine and premen in the body, which are the nitrogenous bases that enter into the formation of nucleic acids.”",
+    explanationAr: "(Lecture 3): “…vitamin “B6” affects all genes with its activity related to the manufacture of purine and premen in the body, which are the nitrogenous bases that enter into the formation of nucleic acids.”"
+  },
+
+  {
+    id: 70,
+    question: "The effect of nutrition on genes this concept falls within the framework of ……….. science.",
+    questionAr: "The effect of nutrition on genes this concept falls within the framework of ……….. science.",
+    type: 'multiple-choice',
+    options: ["genetic", "epigenetic", "nutrition", "omics"],
+    optionsAr: ["genetic", "epigenetic", "nutrition", "omics"],
+    correctAnswer: 1,
+    explanation: "(Lecture 2): “This concept falls within the framework of epigenetic science (science of epigenetics)…”",
+    explanationAr: "(Lecture 2): “This concept falls within the framework of epigenetic science (science of epigenetics)…”"
+  },
+
+  {
+    id: 71,
+    question: "Vitamin ………. affects all genes by its protective action against free radical damage on the genetic material of the DNA.",
+    questionAr: "Vitamin ………. affects all genes by its protective action against free radical damage on the genetic material of the DNA.",
+    type: 'multiple-choice',
+    options: ["D", "E", "A", "B"],
+    optionsAr: ["D", "E", "A", "B"],
+    correctAnswer: 1,
+    explanation: "(Lecture 3): “…vitamin E affects all genes by its protective action against free radical damage on the genetic material of the DNA.”",
+    explanationAr: "(Lecture 3): “…vitamin E affects all genes by its protective action against free radical damage on the genetic material of the DNA.”"
+  },
+
+  {
+    id: 72,
+    question: "The end of the ………… century, scientists have been working on deciphering the genetic code and studying the genetic map of the human.",
+    questionAr: "The end of the ………… century, scientists have been working on deciphering the genetic code and studying the genetic map of the human.",
+    type: 'multiple-choice',
+    options: ["seventeenth", "sixteenth", "nineteenth", "twentieth"],
+    optionsAr: ["seventeenth", "sixteenth", "nineteenth", "twentieth"],
+    correctAnswer: 3,
+    explanation: "(Lecture 1): “Since the end of the twentieth century, scientists have been working on deciphering the genetic code and studying the genetic map of the human being…”",
+    explanationAr: "(Lecture 1): “Since the end of the twentieth century, scientists have been working on deciphering the genetic code and studying the genetic map of the human being…”"
+  },
+
+  {
+    id: 73,
+    question: "…………. is a transcription factor and regulates more than 1000 genes that are involved in the control of calcium homeostasis, bone formation, and cellular growth.",
+    questionAr: "…………. is a transcription factor and regulates more than 1000 genes that are involved in the control of calcium homeostasis, bone formation, and cellular growth.",
+    type: 'multiple-choice',
+    options: ["Pregnane x receptor", "Liver x receptor β,α", "Farnesoid x receptor", "Vitamin D receptor"],
+    optionsAr: ["Pregnane x receptor", "Liver x receptor β,α", "Farnesoid x receptor", "Vitamin D receptor"],
+    correctAnswer: 3,
+    explanation: "(Lecture 4): “VDR is a transcription factor and regulates more than 1000 genes…”",
+    explanationAr: "(Lecture 4): “VDR is a transcription factor and regulates more than 1000 genes…”"
+  },
+
+  {
+    id: 74,
+    question: "The largest number of ……….. diseases are greatly affected by external factors such as nutrition, lifestyle and environment.",
+    questionAr: "The largest number of ……….. diseases are greatly affected by external factors such as nutrition, lifestyle and environment.",
+    type: 'multiple-choice',
+    options: ["chronic", "hereditary", "genetic", "deficiency"],
+    optionsAr: ["chronic", "hereditary", "genetic", "deficiency"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “…the largest number of chronic diseases such as cardiovascular disease, type 2 diabetes and most cancerous diseases, are greatly affected by external factors such as nutrition, lifestyle and environment.”",
+    explanationAr: "(Lecture 1): “…the largest number of chronic diseases such as cardiovascular disease, type 2 diabetes and most cancerous diseases, are greatly affected by external factors such as nutrition, lifestyle and environment.”"
+  },
+
+  {
+    id: 75,
+    question: "Some nutrients necessary for the synthesis of DNA, especially the ………. vitamins.",
+    questionAr: "Some nutrients necessary for the synthesis of DNA, especially the ………. vitamins.",
+    type: 'multiple-choice',
+    options: ["A", "B", "D", "K"],
+    optionsAr: ["A", "B", "D", "K"],
+    correctAnswer: 1,
+    explanation: "(Lecture 2): “…the lack of some nutrients necessary for the synthesis of DNA, especially the B vitamins; It can cause chemical changes in the genetics.”",
+    explanationAr: "(Lecture 2): “…the lack of some nutrients necessary for the synthesis of DNA, especially the B vitamins; It can cause chemical changes in the genetics.”"
+  },
+
+  {
+    id: 76,
+    question: "The ………gene can be replaced, then the activity of the cancer cells can be stopped.",
+    questionAr: "The ………gene can be replaced, then the activity of the cancer cells can be stopped.",
+    type: 'multiple-choice',
+    options: ["p53", "P35", "P55", "P33"],
+    optionsAr: ["p53", "P35", "P55", "P33"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “…a defect in the p53 gene, known as the genome keeper. If this defective gene can be replaced, then the activity of the cancer cells can be stopped.”",
+    explanationAr: "(Lecture 1): “…a defect in the p53 gene, known as the genome keeper. If this defective gene can be replaced, then the activity of the cancer cells can be stopped.”"
+  },
+
+  {
+    id: 77,
+    question: "In animal experiments, an alternative diet rich in …………..fats corrected this harmful effect of fructose.",
+    questionAr: "In animal experiments, an alternative diet rich in …………..fats corrected this harmful effect of fructose.",
+    type: 'multiple-choice',
+    options: ["omega-3", "saturated", "hydrogenated", "unsaturated"],
+    optionsAr: ["omega-3", "saturated", "hydrogenated", "unsaturated"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “…an alternative diet rich in omega-3 fats corrected this harmful effect of fructose.” True/False",
+    explanationAr: "(Lecture 1): “…an alternative diet rich in omega-3 fats corrected this harmful effect of fructose.” True/False"
+  },
+
+  {
+    id: 78,
+    question: "Nutrigenetics aims to describe, characterize and integrate these interactions between diet and gene expression genome-wide.",
+    questionAr: "Nutrigenetics aims to describe, characterize and integrate these interactions between diet and gene expression genome-wide.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(Nutrigenomics) — (Lecture 4): “Nutrigenomics aims to describe, characterize and integrate these interactions between diet and gene expression genome-wide.”",
+    explanationAr: "(Nutrigenomics) — (Lecture 4): “Nutrigenomics aims to describe, characterize and integrate these interactions between diet and gene expression genome-wide.”"
+  },
+
+  {
+    id: 79,
+    question: "Every disease was subject to a precise genetic study that accurately determines the causes of diseases by epigenetic science.",
+    questionAr: "Every disease was subject to a precise genetic study that accurately determines the causes of diseases by epigenetic science.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(genetic science) — (Lecture 1): “…the genetic science brought life, so every disease was subject to a precise genetic study that accurately determines the causes of diseases…”",
+    explanationAr: "(genetic science) — (Lecture 1): “…the genetic science brought life, so every disease was subject to a precise genetic study that accurately determines the causes of diseases…”"
+  },
+
+  {
+    id: 80,
+    question: "Researchers discovered that our genes alone determine our disease of mixed origin, such as heart disease.",
+    questionAr: "Researchers discovered that our genes alone determine our disease of mixed origin, such as heart disease.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(Lecture 2): “…researchers discovered that our genes alone do not determine our disease of mixed origin, such as heart disease, diabetes, cancer, obesity and others.”",
+    explanationAr: "(Lecture 2): “…researchers discovered that our genes alone do not determine our disease of mixed origin, such as heart disease, diabetes, cancer, obesity and others.”"
+  },
+
+  {
+    id: 81,
+    question: "Nutrients change gene expression either through gene regulation, signal transduction, protein synthesis and functions.",
+    questionAr: "Nutrients change gene expression either through gene regulation, signal transduction, protein synthesis and functions.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “Several studies have demonstrated that nutrients change gene expression either through gene regulation, signal transduction, protein synthesis and functions.”",
+    explanationAr: "(Lecture 4): “Several studies have demonstrated that nutrients change gene expression either through gene regulation, signal transduction, protein synthesis and functions.”"
+  },
+
+  {
+    id: 82,
+    question: "Multigenic diseases meaning that only one gene is responsible for infection.",
+    questionAr: "Multigenic diseases meaning that only one gene is responsible for infection.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(monogenic) — (Lecture 1): “…diseases of monogeneous origin (one gene responsible for the disease)…”",
+    explanationAr: "(monogenic) — (Lecture 1): “…diseases of monogeneous origin (one gene responsible for the disease)…”"
+  },
+
+  {
+    id: 83,
+    question: "Nutrigenomics studies the interaction of the food with genes that not cause chronic diseases, such as obesity.",
+    questionAr: "Nutrigenomics studies the interaction of the food with genes that not cause chronic diseases, such as obesity.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(cause) — (Lecture 2): “This specialization studies the interaction of the food we eat with genes that cause chronic diseases, such as heart disease, diabetes, obesity and cancer diseases…”",
+    explanationAr: "(cause) — (Lecture 2): “This specialization studies the interaction of the food we eat with genes that cause chronic diseases, such as heart disease, diabetes, obesity and cancer diseases…”"
+  },
+
+  {
+    id: 84,
+    question: "It has also become possible to read the detailed genetic map for each person and to predict risk factors for various diseases.",
+    questionAr: "It has also become possible to read the detailed genetic map for each person and to predict risk factors for various diseases.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “It has also become possible to read the detailed genetic map for each person and to predict risk factors for various diseases.”",
+    explanationAr: "(Lecture 1): “It has also become possible to read the detailed genetic map for each person and to predict risk factors for various diseases.”"
+  },
+
+  {
+    id: 85,
+    question: "A diet based on genetics is promises great hopes in the treatment of obesity.",
+    questionAr: "A diet based on genetics is promises great hopes in the treatment of obesity.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 2): “…a diet based on genetics… promises great hopes in the fight against obesity…”",
+    explanationAr: "(Lecture 2): “…a diet based on genetics… promises great hopes in the fight against obesity…”"
+  },
+
+  {
+    id: 86,
+    question: "The aim of using diet to prevent or treat diseases and improve health.",
+    questionAr: "The aim of using diet to prevent or treat diseases and improve health.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 2): “…with the aim of using diet to prevent or treat diseases and improve health by allowing a optimal aging.”",
+    explanationAr: "(Lecture 2): “…with the aim of using diet to prevent or treat diseases and improve health by allowing a optimal aging.”"
+  },
+
+  {
+    id: 87,
+    question: "When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.",
+    questionAr: "When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.”",
+    explanationAr: "(Lecture 4): “When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.”"
+  },
+
+  {
+    id: 88,
+    question: "Genetic genes affect the absorption and metabolism of different substances as well as the quality of the response to nutrients.",
+    questionAr: "Genetic genes affect the absorption and metabolism of different substances as well as the quality of the response to nutrients.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 2): “…some genetic genes affect the absorption and metabolism of different substances as well as the quality of the response to nutrients…”",
+    explanationAr: "(Lecture 2): “…some genetic genes affect the absorption and metabolism of different substances as well as the quality of the response to nutrients…”"
+  },
+
+  {
+    id: 89,
+    question: "The health status is a result of the interaction of environment (of which diet is a major part) and genome.",
+    questionAr: "The health status is a result of the interaction of environment (of which diet is a major part) and genome.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 2): “…the health status is a result of the interaction of our environment (of which diet is a major part) and our genome.”",
+    explanationAr: "(Lecture 2): “…the health status is a result of the interaction of our environment (of which diet is a major part) and our genome.”"
+  },
+
+  {
+    id: 90,
+    question: "Nutrition has the most important role in influencing human health.",
+    questionAr: "Nutrition has the most important role in influencing human health.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “Nutrition has the most important role in influencing human health.”",
+    explanationAr: "(Lecture 4): “Nutrition has the most important role in influencing human health.”"
+  },
+
+  {
+    id: 91,
+    question: "Polyphenols have an effect on transcription of genes that inhibit tumor growth.",
+    questionAr: "Polyphenols have an effect on transcription of genes that inhibit tumor growth.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3): “…polyphenols have an effect on transcription of genes that inhibit tumor growth…”",
+    explanationAr: "(Lecture 3): “…polyphenols have an effect on transcription of genes that inhibit tumor growth…”"
+  },
+
+  {
+    id: 92,
+    question: "Abstinence from smoking and losing excess weight works to prevent most of chronic diseases.",
+    questionAr: "Abstinence from smoking and losing excess weight works to prevent most of chronic diseases.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “Abstinence from smoking and losing excess weight works to prevent heart disease, diabetes and some cancers…”",
+    explanationAr: "(Lecture 1): “Abstinence from smoking and losing excess weight works to prevent heart disease, diabetes and some cancers…”"
+  },
+
+  {
+    id: 93,
+    question: "Chronic diseases result of the interaction of several genes with each other, in addition to external factors such as nutrition.",
+    questionAr: "Chronic diseases result of the interaction of several genes with each other, in addition to external factors such as nutrition.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 2): “…as a result of the interaction of several genes with each other, in addition to external factors such as nutrition, lifestyle and the surrounding environment.”",
+    explanationAr: "(Lecture 2): “…as a result of the interaction of several genes with each other, in addition to external factors such as nutrition, lifestyle and the surrounding environment.”"
+  },
+
+  {
+    id: 94,
+    question: "A diet rich in selenium, such as broccoli and cauliflower, reduces a person's risk of developing prostate cancer and colon cancer.",
+    questionAr: "A diet rich in selenium, such as broccoli and cauliflower, reduces a person's risk of developing prostate cancer and colon cancer.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3): “…a diet rich in selenium, such as broccoli and cauliflower, reduces a person's risk of developing prostate cancer and colon cancer…”",
+    explanationAr: "(Lecture 3): “…a diet rich in selenium, such as broccoli and cauliflower, reduces a person's risk of developing prostate cancer and colon cancer…”"
+  },
+
+  {
+    id: 95,
+    question: "Vitamin D is a micronutrient that can be obtained in its D2 form from fatty fish, or as D3 from plants or fungi.",
+    questionAr: "Vitamin D is a micronutrient that can be obtained in its D2 form from fatty fish, or as D3 from plants or fungi.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(D3 from fatty fish, D2 from plants or fungi) — (Lecture 4): “…obtained in its D 3 from animals, such as fatty fish, or as D 2 from plants or fungi (Fig. 5).”",
+    explanationAr: "(D3 from fatty fish, D2 from plants or fungi) — (Lecture 4): “…obtained in its D 3 from animals, such as fatty fish, or as D 2 from plants or fungi (Fig. 5).”"
+  },
+
+  {
+    id: 96,
+    question: "The negative effect of good sleep and exercise on our genetic genes.",
+    questionAr: "The negative effect of good sleep and exercise on our genetic genes.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(positive) — (Lecture 1): “…in addition to the positive effect of good sleep and exercise on our genetic genes.”",
+    explanationAr: "(positive) — (Lecture 1): “…in addition to the positive effect of good sleep and exercise on our genetic genes.”"
+  },
+
+  {
+    id: 97,
+    question: "The riboflavin affects all genes in terms of being considered part of the composition of the biological material nicotinamide adenine dinucleotide (NAD).",
+    questionAr: "The riboflavin affects all genes in terms of being considered part of the composition of the biological material nicotinamide adenine dinucleotide (NAD).",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(Flavin adenine dinucleotide, FAD) — (Lecture 3): “…riboflavin “vitamin B2” affects all genes in terms of being considered part of the composition of the biological material Flavin adenine dInuclotide (FAD)…”",
+    explanationAr: "(Flavin adenine dinucleotide, FAD) — (Lecture 3): “…riboflavin “vitamin B2” affects all genes in terms of being considered part of the composition of the biological material Flavin adenine dInuclotide (FAD)…”"
+  },
+
+  {
+    id: 98,
+    question: "Genetics play a significant role in our lives and they affect our health, behavior, nutrition, and even our life choices.",
+    questionAr: "Genetics play a significant role in our lives and they affect our health, behavior, nutrition, and even our life choices.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 1: “Genetics play a significant role in our lives. They affect our health, our behavior, our nutrition, and even our life choices.”",
+    explanationAr: "Lecture 1: “Genetics play a significant role in our lives. They affect our health, our behavior, our nutrition, and even our life choices.”"
+  },
+
+  {
+    id: 99,
+    question: "Nutrigenomics studies the interaction of the food with genes that cause chronic diseases, such as obesity.",
+    questionAr: "Nutrigenomics studies the interaction of the food with genes that cause chronic diseases, such as obesity.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 2: “This specialization studies the interaction of the food we eat with genes that cause chronic diseases, such as heart disease, diabetes, obesity and cancer diseases…”",
+    explanationAr: "Lecture 2: “This specialization studies the interaction of the food we eat with genes that cause chronic diseases, such as heart disease, diabetes, obesity and cancer diseases…”"
+  },
+
+  {
+    id: 100,
+    question: "Eating food rich in nutrients that negatively affect our genes.",
+    questionAr: "Eating food rich in nutrients that negatively affect our genes.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(positively) — Lecture 2: “…the effect of food on genes, whether negative or positive…”",
+    explanationAr: "(positively) — Lecture 2: “…the effect of food on genes, whether negative or positive…”"
+  },
+
+  {
+    id: 101,
+    question: "Gene therapy cannot used to train the immune system to be more able to recognize and eliminate cancer cells.",
+    questionAr: "Gene therapy cannot used to train the immune system to be more able to recognize and eliminate cancer cells.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "Lecture 1: “Gene therapy can also be used to train the immune system to be more able to recognize and eliminate cancer cells.”",
+    explanationAr: "Lecture 1: “Gene therapy can also be used to train the immune system to be more able to recognize and eliminate cancer cells.”"
+  },
+
+  {
+    id: 102,
+    question: "Selenium supports many vital processes in the body, especially if it is associated with vitamin A.",
+    questionAr: "Selenium supports many vital processes in the body, especially if it is associated with vitamin A.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(vitamin E) — Lecture 3: “…especially if selenium is associated with vitamin E.”",
+    explanationAr: "(vitamin E) — Lecture 3: “…especially if selenium is associated with vitamin E.”"
+  },
+
+  {
+    id: 103,
+    question: "Genetics not influence food choices, and influence the way metabolize different foods.",
+    questionAr: "Genetics not influence food choices, and influence the way metabolize different foods.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "Lecture 2: “…the effect of individual genetic differences that interfere with the effect of food on human health.”",
+    explanationAr: "Lecture 2: “…the effect of individual genetic differences that interfere with the effect of food on human health.”"
+  },
+
+  {
+    id: 104,
+    question: "In Phenylketonuria the enzyme phenylalanine hydroxylase is absent, and too much phenylalanine accumulates in the body causing mental retardation in newborns.",
+    questionAr: "In Phenylketonuria the enzyme phenylalanine hydroxylase is absent, and too much phenylalanine accumulates in the body causing mental retardation in newborns.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 3: “Fundamentally, is a disease of amino acid metabolism (phenylalanine).”",
+    explanationAr: "Lecture 3: “Fundamentally, is a disease of amino acid metabolism (phenylalanine).”"
+  },
+
+  {
+    id: 105,
+    question: "Healthy eating habits can improve our diseased genes and be protective against many diseases of genetic origin.",
+    questionAr: "Healthy eating habits can improve our diseased genes and be protective against many diseases of genetic origin.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 1: “Changing our lifestyles can dramatically change the activity of our genes.”",
+    explanationAr: "Lecture 1: “Changing our lifestyles can dramatically change the activity of our genes.”"
+  },
+
+  {
+    id: 106,
+    question: "Gene therapy depends on adding a healthy gene, removing or modifying the defective gene, to completely treat diseases of chronic origin.",
+    questionAr: "Gene therapy depends on adding a healthy gene, removing or modifying the defective gene, to completely treat diseases of chronic origin.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(genetic origin) — Lecture 1: “…to completely treat diseases of genetic origin.”",
+    explanationAr: "(genetic origin) — Lecture 1: “…to completely treat diseases of genetic origin.”"
+  },
+
+  {
+    id: 107,
+    question: "Genetic diet will not help nutritionists to choose a diet suitable for the genetics of people, and thus treat obesity and prevent chronic diseases.",
+    questionAr: "Genetic diet will not help nutritionists to choose a diet suitable for the genetics of people, and thus treat obesity and prevent chronic diseases.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(will help) — Lecture 2: “…promises great hopes in the fight against obesity and the choice of people's diet according to their genetic map.”",
+    explanationAr: "(will help) — Lecture 2: “…promises great hopes in the fight against obesity and the choice of people's diet according to their genetic map.”"
+  },
+
+  {
+    id: 108,
+    question: "Molecular nutrition has emerged as a new area in nutritional science following both advances in molecular biology and requirements for explaining the organism's responses to nutrients at a molecular level.",
+    questionAr: "Molecular nutrition has emerged as a new area in nutritional science following both advances in molecular biology and requirements for explaining the organism's responses to nutrients at a molecular level.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “Molecular nutrition has emerged as a new area in nutritional science following both advances in molecular biology…”",
+    explanationAr: "(Lecture 1): “Molecular nutrition has emerged as a new area in nutritional science following both advances in molecular biology…”"
+  },
+
+  {
+    id: 109,
+    question: "Nutrigenomics to know the influence of genetic variations in the organism's response to nutrients.",
+    questionAr: "Nutrigenomics to know the influence of genetic variations in the organism's response to nutrients.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(Nutrigenetics) — (Lecture 2): “Nutrigenetics to know the influence of genetic variations in the organism response to nutrients…”",
+    explanationAr: "(Nutrigenetics) — (Lecture 2): “Nutrigenetics to know the influence of genetic variations in the organism response to nutrients…”"
+  },
+
+  {
+    id: 110,
+    question: "In phenylketonuria, the enzyme phenylalanine hydroxylase is present, and too much phenylalanine accumulates in the body, causing mental retardation in newborns.",
+    questionAr: "In phenylketonuria, the enzyme phenylalanine hydroxylase is present, and too much phenylalanine accumulates in the body, causing mental retardation in newborns.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(absent) — (Lecture 3): “The lack of phenylalanine hydroxylase activity will lead to increased phenylalanine in the body…”",
+    explanationAr: "(absent) — (Lecture 3): “The lack of phenylalanine hydroxylase activity will lead to increased phenylalanine in the body…”"
+  },
+
+  {
+    id: 111,
+    question: "Thiamine affects all genes in terms of being considered part of the synthesis of thiamine pyrophosphate (TPP).",
+    questionAr: "Thiamine affects all genes in terms of being considered part of the synthesis of thiamine pyrophosphate (TPP).",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3): “…thiamine, “vitamin B1”, also affects all genes in terms of being considered part of the synthesis of thiamine pyrophosphate (TPP)…”",
+    explanationAr: "(Lecture 3): “…thiamine, “vitamin B1”, also affects all genes in terms of being considered part of the synthesis of thiamine pyrophosphate (TPP)…”"
+  },
+
+  {
+    id: 112,
+    question: "Genetic modification has become a solution to treat many genetic diseases by adding a healthy gene or removing the defective gene.",
+    questionAr: "Genetic modification has become a solution to treat many genetic diseases by adding a healthy gene or removing the defective gene.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): same as Final 2022/2023 Q2.",
+    explanationAr: "(Lecture 1): same as Final 2022/2023 Q2."
+  },
+
+  {
+    id: 113,
+    question: "Cancer can arise from the same tissues and organs in the body; thus, there are not many different forms of cancer.",
+    questionAr: "Cancer can arise from the same tissues and organs in the body; thus, there are not many different forms of cancer.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(Lecture 3): “Cancer can arise from different tissues and organs in the body, thus there are many different forms of cancer.”",
+    explanationAr: "(Lecture 3): “Cancer can arise from different tissues and organs in the body, thus there are many different forms of cancer.”"
+  },
+
+  {
+    id: 114,
+    question: "Vitamin D is a micronutrient that can be obtained in its D3 form from fatty fish, or as D2 from plants or fungi.",
+    questionAr: "Vitamin D is a micronutrient that can be obtained in its D3 form from fatty fish, or as D2 from plants or fungi.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “Vitamin D is a micronutrient that can be obtained in its D 3 from animals, such as fatty fish, or as D 2 from plants or fungi…”",
+    explanationAr: "(Lecture 4): “Vitamin D is a micronutrient that can be obtained in its D 3 from animals, such as fatty fish, or as D 2 from plants or fungi…”"
+  },
+
+  {
+    id: 115,
+    question: "Selenium supports many vital processes in the body, especially if it is associated with vitamin E.",
+    questionAr: "Selenium supports many vital processes in the body, especially if it is associated with vitamin E.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 3): “…especially if selenium is associated with vitamin E.”",
+    explanationAr: "(Lecture 3): “…especially if selenium is associated with vitamin E.”"
+  },
+
+  {
+    id: 116,
+    question: "When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.",
+    questionAr: "When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 4): “When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.”",
+    explanationAr: "(Lecture 4): “When a gene changes, it leads to a change in the absorption, metabolism, and response to the nutrient.”"
+  },
+
+  {
+    id: 117,
+    question: "In animal experiments, a diet rich in fructose disrupted memory in mice.",
+    questionAr: "In animal experiments, a diet rich in fructose disrupted memory in mice.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “In animal experiments, a diet rich in fructose disrupted memory in mice…”",
+    explanationAr: "(Lecture 1): “In animal experiments, a diet rich in fructose disrupted memory in mice…”"
+  },
+
+  {
+    id: 118,
+    question: "Molecular nutrition helped address fundamental questions of health and provided exquisite mechanistic explanations of the cause and effect.",
+    questionAr: "Molecular nutrition helped address fundamental questions of health and provided exquisite mechanistic explanations of the cause and effect.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 1: “Molecular nutrition helped address fundamental questions of health and provided exquisite mechanistic explanations of the cause and effect.”",
+    explanationAr: "Lecture 1: “Molecular nutrition helped address fundamental questions of health and provided exquisite mechanistic explanations of the cause and effect.”"
+  },
+
+  {
+    id: 119,
+    question: "In animal experiments, a diet rich in sucrose disrupted memory in mice.",
+    questionAr: "In animal experiments, a diet rich in sucrose disrupted memory in mice.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(fructose) — Lecture 1: “a diet rich in fructose disrupted memory in mice”.",
+    explanationAr: "(fructose) — Lecture 1: “a diet rich in fructose disrupted memory in mice”."
+  },
+
+  {
+    id: 120,
+    question: "Riboflavin affects all genes in terms of being considered part of the composition of the biological material Flavin adenine dinucleotide (FAD).",
+    questionAr: "Riboflavin affects all genes in terms of being considered part of the composition of the biological material Flavin adenine dinucleotide (FAD).",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 3: “…the riboflavin “vitamin B2” affects all genes in terms of being considered part of the composition of the biological material Flavin adenine dInuclotide (FAD)…”",
+    explanationAr: "Lecture 3: “…the riboflavin “vitamin B2” affects all genes in terms of being considered part of the composition of the biological material Flavin adenine dInuclotide (FAD)…”"
+  },
+
+  {
+    id: 121,
+    question: "Nutrigenomics studies the effect of nutrients on DNA and gene expression.",
+    questionAr: "Nutrigenomics studies the effect of nutrients on DNA and gene expression.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 2: “…nutrigenomics studies the effect of nutrients on DNA and gene expression…”",
+    explanationAr: "Lecture 2: “…nutrigenomics studies the effect of nutrients on DNA and gene expression…”"
+  },
+
+  {
+    id: 122,
+    question: "Genetic modification has become a solution to treat many chronic diseases by adding a healthy gene or removing the defective gene.",
+    questionAr: "Genetic modification has become a solution to treat many chronic diseases by adding a healthy gene or removing the defective gene.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(genetic) — Lecture 1: “…treat many genetic diseases by adding a healthy gene or removing the defective gene.”",
+    explanationAr: "(genetic) — Lecture 1: “…treat many genetic diseases by adding a healthy gene or removing the defective gene.”"
+  },
+
+  {
+    id: 123,
+    question: "Dietary factors that probably decrease the cancer risk include a high intake of preserved meat, salt-preserved foods, very hot drinks, and spicy food.",
+    questionAr: "Dietary factors that probably decrease the cancer risk include a high intake of preserved meat, salt-preserved foods, very hot drinks, and spicy food.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(increase) — Lecture 3: “Dietary factors that probably increase the cancer risk include high intake of preserved meat (colorectum), of salt-preserved foods and salt (stomach) and of very hot drinks and spicy food…”",
+    explanationAr: "(increase) — Lecture 3: “Dietary factors that probably increase the cancer risk include high intake of preserved meat (colorectum), of salt-preserved foods and salt (stomach) and of very hot drinks and spicy food…”"
+  },
+
+  {
+    id: 124,
+    question: "In phenylketonuria, the enzyme arginine hydroxylase is absent, and too much phenylalanine accumulates in the body, causing mental retardation in newborns.",
+    questionAr: "In phenylketonuria, the enzyme arginine hydroxylase is absent, and too much phenylalanine accumulates in the body, causing mental retardation in newborns.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(phenylalanine hydroxylase) — Lecture 3: “…typically caused by a deficiency of phenylalanine hydroxylase (PAH).”",
+    explanationAr: "(phenylalanine hydroxylase) — Lecture 3: “…typically caused by a deficiency of phenylalanine hydroxylase (PAH).”"
+  },
+
+  {
+    id: 125,
+    question: "The nutrient may regulate DNA transcription and protein synthesis.",
+    questionAr: "The nutrient may regulate DNA transcription and protein synthesis.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 4: “On the other hand, the nutrient may regulate DNA transcription and protein synthesis”",
+    explanationAr: "Lecture 4: “On the other hand, the nutrient may regulate DNA transcription and protein synthesis”"
+  },
+
+  {
+    id: 126,
+    question: "Genistein activates genes that lead to the death of cancerous breast cells and reduce their growth.",
+    questionAr: "Genistein activates genes that lead to the death of cancerous breast cells and reduce their growth.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 3: “…genistein activates genes that lead to the death of cancerous breast cells and reduce their growth.”",
+    explanationAr: "Lecture 3: “…genistein activates genes that lead to the death of cancerous breast cells and reduce their growth.”"
+  },
+
+  {
+    id: 127,
+    question: "Vitamin D is a micronutrient that can be obtained in its D2 form from fatty fish, or as D3 from plants or fungi.",
+    questionAr: "Vitamin D is a micronutrient that can be obtained in its D2 form from fatty fish, or as D3 from plants or fungi.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "Lecture 4: “…obtained in its D 3 from animals, such as fatty fish, or as D 2 from plants or fungi (Fig. 5).”",
+    explanationAr: "Lecture 4: “…obtained in its D 3 from animals, such as fatty fish, or as D 2 from plants or fungi (Fig. 5).”"
+  },
+
+  {
+    id: 128,
+    question: "Molecular nutrition has not helped address fundamental questions of health and has not provided exquisite mechanistic explanations of cause and effect.",
+    questionAr: "Molecular nutrition has not helped address fundamental questions of health and has not provided exquisite mechanistic explanations of cause and effect.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "Lecture 1: “Molecular nutrition helped address fundamental questions of health…”",
+    explanationAr: "Lecture 1: “Molecular nutrition helped address fundamental questions of health…”"
+  },
+
+  {
+    id: 129,
+    question: "Some nutrients are necessary for the synthesis of DNA, especially the B vitamins.",
+    questionAr: "Some nutrients are necessary for the synthesis of DNA, especially the B vitamins.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 2: “…the lack of some nutrients necessary for the synthesis of DNA, especially the B vitamins…”",
+    explanationAr: "Lecture 2: “…the lack of some nutrients necessary for the synthesis of DNA, especially the B vitamins…”"
+  },
+
+  {
+    id: 130,
+    question: "Niacin affects all genes in terms of being considered part of the synthesis of nicotinamide adenine dinucleotide (NAD).",
+    questionAr: "Niacin affects all genes in terms of being considered part of the synthesis of nicotinamide adenine dinucleotide (NAD).",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 3: “…part of the synthesis of nicotinamidadenine dinuclotide (NAD)…”",
+    explanationAr: "Lecture 3: “…part of the synthesis of nicotinamidadenine dinuclotide (NAD)…”"
+  },
+
+  {
+    id: 131,
+    question: "Dietary molecules can both increase or reduce the cancer risk, but compared with smoking their effects are usually large.",
+    questionAr: "Dietary molecules can both increase or reduce the cancer risk, but compared with smoking their effects are usually large.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(small) — Lecture 3: “Thus, dietary molecules can both increase or reduce the cancer risk, but compared with smoking their effects are usually small.”",
+    explanationAr: "(small) — Lecture 3: “Thus, dietary molecules can both increase or reduce the cancer risk, but compared with smoking their effects are usually small.”"
+  },
+
+  {
+    id: 132,
+    question: "The largest number of chronic diseases are greatly affected by external factors such as nutrition, lifestyle, and environment.",
+    questionAr: "The largest number of chronic diseases are greatly affected by external factors such as nutrition, lifestyle, and environment.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 1: “…the largest number of chronic diseases… are greatly affected by external factors such as nutrition, lifestyle and environment.”",
+    explanationAr: "Lecture 1: “…the largest number of chronic diseases… are greatly affected by external factors such as nutrition, lifestyle and environment.”"
+  },
+
+  {
+    id: 133,
+    question: "Vitamin D is a macronutrient that can be obtained in its D3 form from fatty fish, or as D2 from plants or fungi.",
+    questionAr: "Vitamin D is a macronutrient that can be obtained in its D3 form from fatty fish, or as D2 from plants or fungi.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(micronutrient) — Lecture 4: “Vitamin D is a micronutrient…”",
+    explanationAr: "(micronutrient) — Lecture 4: “Vitamin D is a micronutrient…”"
+  },
+
+  {
+    id: 134,
+    question: "Nutrigenetics studies the effect of individual gene variation on the interaction between diet and health.",
+    questionAr: "Nutrigenetics studies the effect of individual gene variation on the interaction between diet and health.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 2: “It studies the effect of individual gene variation on the interaction between diet and health…”",
+    explanationAr: "Lecture 2: “It studies the effect of individual gene variation on the interaction between diet and health…”"
+  },
+
+  {
+    id: 135,
+    question: "A diet rich in selenium, such as broccoli and cauliflower, does not reduce a person's risk of developing prostate cancer or colon cancer.",
+    questionAr: "A diet rich in selenium, such as broccoli and cauliflower, does not reduce a person's risk of developing prostate cancer or colon cancer.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "Lecture 3: “…a diet rich in selenium, such as broccoli and cauliflower, reduces a person's risk of developing prostate cancer and colon cancer…”",
+    explanationAr: "Lecture 3: “…a diet rich in selenium, such as broccoli and cauliflower, reduces a person's risk of developing prostate cancer and colon cancer…”"
+  },
+
+  {
+    id: 136,
+    question: "Nutrients change gene expression through gene regulation, signal transduction, protein synthesis, and functions.",
+    questionAr: "Nutrients change gene expression through gene regulation, signal transduction, protein synthesis, and functions.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 4: “…nutrients change gene expression either through gene regulation, signal transduction, protein synthesis and functions.”",
+    explanationAr: "Lecture 4: “…nutrients change gene expression either through gene regulation, signal transduction, protein synthesis and functions.”"
+  },
+
+  {
+    id: 137,
+    question: "In animal experiments, an alternative diet rich in omega-3 fats corrected the harmful effect of fructose that disrupted memory in mice.",
+    questionAr: "In animal experiments, an alternative diet rich in omega-3 fats corrected the harmful effect of fructose that disrupted memory in mice.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "Lecture 1: “…an alternative diet rich in omega-3 fats corrected this harmful effect of fructose.”",
+    explanationAr: "Lecture 1: “…an alternative diet rich in omega-3 fats corrected this harmful effect of fructose.”"
+  },
+
+  {
+    id: 138,
+    question: "Genetics not play a significant role in our lives…",
+    questionAr: "Genetics not play a significant role in our lives…",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(L1: “Genetics play a significant role in our lives.”) —",
+    explanationAr: "(L1: “Genetics play a significant role in our lives.”) —"
+  },
+
+  {
+    id: 139,
+    question: "Genetic diseases result of the interaction of several genes with each other, in addition to external factors such as nutrition.",
+    questionAr: "Genetic diseases result of the interaction of several genes with each other, in addition to external factors such as nutrition.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(chronic diseases) (L2: “These diseases, despite their genetic origin, do not occur due to a single genetic mutation…”)",
+    explanationAr: "(chronic diseases) (L2: “These diseases, despite their genetic origin, do not occur due to a single genetic mutation…”)"
+  },
+
+  {
+    id: 140,
+    question: "The scientists concluded that the effect of large amounts of folic acid on health leads to enhancing the growth of tumors.",
+    questionAr: "The scientists concluded that the effect of large amounts of folic acid on health leads to enhancing the growth of tumors.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L3: “…the increase leads to enhancing the growth of tumors due to its role in the secretion of DNA.”) —",
+    explanationAr: "(L3: “…the increase leads to enhancing the growth of tumors due to its role in the secretion of DNA.”) —"
+  },
+
+  {
+    id: 141,
+    question: "Polyphenols have an effect on transcription of genes that inhibit tumor growth.",
+    questionAr: "Polyphenols have an effect on transcription of genes that inhibit tumor growth.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L3) —",
+    explanationAr: "(L3) —"
+  },
+
+  {
+    id: 142,
+    question: "Genetic monogenic diseases such as cystic fibrosis, hemophilia, and some cancerous diseases.",
+    questionAr: "Genetic monogenic diseases such as cystic fibrosis, hemophilia, and some cancerous diseases.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L1: “…especially cystic fibrosis, hemophilia, and some cancerous diseases.”) —",
+    explanationAr: "(L1: “…especially cystic fibrosis, hemophilia, and some cancerous diseases.”) —"
+  },
+
+  {
+    id: 143,
+    question: "The health status is a result of the interaction of environment (of which diet is a major part) and genome.",
+    questionAr: "The health status is a result of the interaction of environment (of which diet is a major part) and genome.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L2) —",
+    explanationAr: "(L2) —"
+  },
+
+  {
+    id: 144,
+    question: "Nutrients change gene expression either through gene regulation, signal transduction, protein synthesis and functions.",
+    questionAr: "Nutrients change gene expression either through gene regulation, signal transduction, protein synthesis and functions.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L4) —",
+    explanationAr: "(L4) —"
+  },
+
+  {
+    id: 145,
+    question: "A diet based on genetics is promises great hopes in the treatment of obesity.",
+    questionAr: "A diet based on genetics is promises great hopes in the treatment of obesity.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L2) —",
+    explanationAr: "(L2) —"
+  },
+
+  {
+    id: 146,
+    question: "Nutrigenomics studies the interaction of the food with genes that cause chronic diseases, such as obesity.",
+    questionAr: "Nutrigenomics studies the interaction of the food with genes that cause chronic diseases, such as obesity.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L2) —",
+    explanationAr: "(L2) —"
+  },
+
+  {
+    id: 147,
+    question: "It has also become possible to read the detailed genetic map for each person…",
+    questionAr: "It has also become possible to read the detailed genetic map for each person…",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L1) —",
+    explanationAr: "(L1) —"
+  },
+
+  {
+    id: 148,
+    question: "Selenium supports many vital processes in the body, especially if it is associated with vitamin A.",
+    questionAr: "Selenium supports many vital processes in the body, especially if it is associated with vitamin A.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(vitamin E) (L3)",
+    explanationAr: "(vitamin E) (L3)"
+  },
+
+  {
+    id: 149,
+    question: "Healthy eating habits cannot improve our diseased genes…",
+    questionAr: "Healthy eating habits cannot improve our diseased genes…",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(L1: “Changing our lifestyles can dramatically change the activity of our genes.”) —",
+    explanationAr: "(L1: “Changing our lifestyles can dramatically change the activity of our genes.”) —"
+  },
+
+  {
+    id: 150,
+    question: "Gene therapy can not used to train the immune system…",
+    questionAr: "Gene therapy can not used to train the immune system…",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(L1: “Gene therapy can also be used to train the immune system…”) —",
+    explanationAr: "(L1: “Gene therapy can also be used to train the immune system…”) —"
+  },
+
+  {
+    id: 151,
+    question: "Genetic diet will help nutritionists to choose a diet suitable for the genetics of people…",
+    questionAr: "Genetic diet will help nutritionists to choose a diet suitable for the genetics of people…",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L2) —",
+    explanationAr: "(L2) —"
+  },
+
+  {
+    id: 152,
+    question: "Nutrition has the most important role in influencing human health.",
+    questionAr: "Nutrition has the most important role in influencing human health.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L4) —",
+    explanationAr: "(L4) —"
+  },
+
+  {
+    id: 153,
+    question: "Researchers discovered that our genes alone determine our disease of mixed origin, such as heart disease.",
+    questionAr: "Researchers discovered that our genes alone determine our disease of mixed origin, such as heart disease.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(L2: “our genes alone do not determine our disease of mixed origin”) —",
+    explanationAr: "(L2: “our genes alone do not determine our disease of mixed origin”) —"
+  },
+
+  {
+    id: 154,
+    question: "Genetic multigenic diseases meaning that only one gene is responsible for infection.",
+    questionAr: "Genetic multigenic diseases meaning that only one gene is responsible for infection.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(monogenic) (L1: “(one gene responsible for the disease)”)",
+    explanationAr: "(monogenic) (L1: “(one gene responsible for the disease)”)"
+  },
+
+  {
+    id: 155,
+    question: "Genetics influence food choices, and influence the way metabolize different foods.",
+    questionAr: "Genetics influence food choices, and influence the way metabolize different foods.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L2) —",
+    explanationAr: "(L2) —"
+  },
+
+  {
+    id: 156,
+    question: "The …… gene can be replaced, then the activity of the cancer cells can be stopped.",
+    questionAr: "The …… gene can be replaced, then the activity of the cancer cells can be stopped.",
+    type: 'multiple-choice',
+    options: ["p53", "P35", "P55"],
+    optionsAr: ["p53", "P35", "P55"],
+    correctAnswer: 0,
+    explanation: "(L1: “…a defect in the p53 gene, known as the genome keeper…”)",
+    explanationAr: "(L1: “…a defect in the p53 gene, known as the genome keeper…”)"
+  },
+
+  {
+    id: 157,
+    question: "In …… the enzyme phenylalanine hydroxylase is absent, and too much phenylalanine accumulates in the body causing mental retardation in newborns.",
+    questionAr: "In …… the enzyme phenylalanine hydroxylase is absent, and too much phenylalanine accumulates in the body causing mental retardation in newborns.",
+    type: 'multiple-choice',
+    options: ["Phenylketonuria", "cystinuria", "alcaptonuria"],
+    optionsAr: ["Phenylketonuria", "cystinuria", "alcaptonuria"],
+    correctAnswer: 0,
+    explanation: "(L3)",
+    explanationAr: "(L3)"
+  },
+
+  {
+    id: 158,
+    question: "…… activates genes that lead to the death of cancerous breast cells and reduce their growth.",
+    questionAr: "…… activates genes that lead to the death of cancerous breast cells and reduce their growth.",
+    type: 'multiple-choice',
+    options: ["Selenium", "Genistein", "Catechins"],
+    optionsAr: ["Selenium", "Genistein", "Catechins"],
+    correctAnswer: 1,
+    explanation: "(L3: “genistein activates genes that lead to the death of cancerous breast cells and reduce their growth.”)",
+    explanationAr: "(L3: “genistein activates genes that lead to the death of cancerous breast cells and reduce their growth.”)"
+  },
+
+  {
+    id: 159,
+    question: "The largest number of …… diseases are greatly affected by external factors such as nutrition, lifestyle and environment.",
+    questionAr: "The largest number of …… diseases are greatly affected by external factors such as nutrition, lifestyle and environment.",
+    type: 'multiple-choice',
+    options: ["chronic", "heredita", "genetic"],
+    optionsAr: ["chronic", "heredita", "genetic"],
+    correctAnswer: 0,
+    explanation: "(L1)",
+    explanationAr: "(L1)"
+  },
+
+  {
+    id: 160,
+    question: "…… studies the effect of nutrients on DNA and gene expression.",
+    questionAr: "…… studies the effect of nutrients on DNA and gene expression.",
+    type: 'multiple-choice',
+    options: ["Nutrigenomics", "Epigenetics", "Nutrigenetics"],
+    optionsAr: ["Nutrigenomics", "Epigenetics", "Nutrigenetics"],
+    correctAnswer: 0,
+    explanation: "(L2)",
+    explanationAr: "(L2)"
+  },
+
+  {
+    id: 161,
+    question: "Some nutrients necessary for the synthesis of DNA, especial the …… vitamins.",
+    questionAr: "Some nutrients necessary for the synthesis of DNA, especial the …… vitamins.",
+    type: 'multiple-choice',
+    options: ["A", "B", "K"],
+    optionsAr: ["A", "B", "K"],
+    correctAnswer: 1,
+    explanation: "(L2)",
+    explanationAr: "(L2)"
+  },
+
+  {
+    id: 162,
+    question: "The …… that carries the genetic instructions that control the various functions of the body.",
+    questionAr: "The …… that carries the genetic instructions that control the various functions of the body.",
+    type: 'multiple-choice',
+    options: ["genetic code", "genotype", "genome"],
+    optionsAr: ["genetic code", "genotype", "genome"],
+    correctAnswer: 0,
+    explanation: "(L1: “the genetic code, which carries the genetic instructions that control the various functions of the body.”)",
+    explanationAr: "(L1: “the genetic code, which carries the genetic instructions that control the various functions of the body.”)"
+  },
+
+  {
+    id: 163,
+    question: "The feasibility of an increase in folic acid in infants who possess a gene in which there is …… in extending their lives.",
+    questionAr: "The feasibility of an increase in folic acid in infants who possess a gene in which there is …… in extending their lives.",
+    type: 'multiple-choice',
+    options: ["676T-allele", "677T-allele", "678T-allele"],
+    optionsAr: ["676T-allele", "677T-allele", "678T-allele"],
+    correctAnswer: 1,
+    explanation: "(L3: “…infants who possess a gene in which there is (677T-allele) in extending their lives…”)",
+    explanationAr: "(L3: “…infants who possess a gene in which there is (677T-allele) in extending their lives…”)"
+  },
+
+  {
+    id: 164,
+    question: "…… to know the influence of genetic variations in the organism response to nutrients.",
+    questionAr: "…… to know the influence of genetic variations in the organism response to nutrients.",
+    type: 'multiple-choice',
+    options: ["Nutrigenomics", "Nutrigenetics", "Epigenetics"],
+    optionsAr: ["Nutrigenomics", "Nutrigenetics", "Epigenetics"],
+    correctAnswer: 1,
+    explanation: "(L2)",
+    explanationAr: "(L2)"
+  },
+
+  {
+    id: 165,
+    question: "…… affects all genes in terms of being considered part of the synthesis of nicotinamidadenine dinucleotide (NAD).",
+    questionAr: "…… affects all genes in terms of being considered part of the synthesis of nicotinamidadenine dinucleotide (NAD).",
+    type: 'multiple-choice',
+    options: ["Thiamine", "Riboflavin", "Niacin"],
+    optionsAr: ["Thiamine", "Riboflavin", "Niacin"],
+    correctAnswer: 2,
+    explanation: "(L3)",
+    explanationAr: "(L3)"
+  },
+
+  {
+    id: 166,
+    question: "…… therapy is treatment of genetic monogenic diseases.",
+    questionAr: "…… therapy is treatment of genetic monogenic diseases.",
+    type: 'multiple-choice',
+    options: ["Gene", "Psycho", "Radiation"],
+    optionsAr: ["Gene", "Psycho", "Radiation"],
+    correctAnswer: 0,
+    explanation: "(L1)",
+    explanationAr: "(L1)"
+  },
+
+  {
+    id: 167,
+    question: "Health status = ∫ (conception → now) exposure × ……",
+    questionAr: "Health status = ∫ (conception → now) exposure × ……",
+    type: 'multiple-choice',
+    options: ["genotype", "genome", "gene"],
+    optionsAr: ["genotype", "genome", "gene"],
+    correctAnswer: 1,
+    explanation: "(L2, Fig. 3)",
+    explanationAr: "(L2, Fig. 3)"
+  },
+
+  {
+    id: 168,
+    question: "Vitamin …… affects all genes by its protective action against free radical damage on the genetic material of the DNA.",
+    questionAr: "Vitamin …… affects all genes by its protective action against free radical damage on the genetic material of the DNA.",
+    type: 'multiple-choice',
+    options: ["D", "E", "A"],
+    optionsAr: ["D", "E", "A"],
+    correctAnswer: 1,
+    explanation: "(L3)",
+    explanationAr: "(L3)"
+  },
+
+  {
+    id: 169,
+    question: "…… which links our genetics with external environmental influences, and examines the functional changes.",
+    questionAr: "…… which links our genetics with external environmental influences, and examines the functional changes.",
+    type: 'multiple-choice',
+    options: ["Genomics", "Epigenetics", "Proteomics"],
+    optionsAr: ["Genomics", "Epigenetics", "Proteomics"],
+    correctAnswer: 1,
+    explanation: "(L1)",
+    explanationAr: "(L1)"
+  },
+
+  {
+    id: 170,
+    question: "In animal experiments, an alternative diet rich in …… fats corrected this harmful effect of fructose.",
+    questionAr: "In animal experiments, an alternative diet rich in …… fats corrected this harmful effect of fructose.",
+    type: 'multiple-choice',
+    options: ["omega-3", "saturated", "unsaturated"],
+    optionsAr: ["omega-3", "saturated", "unsaturated"],
+    correctAnswer: 0,
+    explanation: "(L1)",
+    explanationAr: "(L1)"
+  },
+
+  {
+    id: 171,
+    question: "…… is considered a strong antioxidant, which supports many vital processes in the body.",
+    questionAr: "…… is considered a strong antioxidant, which supports many vital processes in the body.",
+    type: 'multiple-choice',
+    options: ["Selenium", "Genistein", "Catechins"],
+    optionsAr: ["Selenium", "Genistein", "Catechins"],
+    correctAnswer: 0,
+    explanation: "(L3)",
+    explanationAr: "(L3)"
+  },
+
+  {
+    id: 172,
+    question: "The effect of nutrition on genes this concept falls within the framework of …… science.",
+    questionAr: "The effect of nutrition on genes this concept falls within the framework of …… science.",
+    type: 'multiple-choice',
+    options: ["genetic", "epigenetic", "nutrition"],
+    optionsAr: ["genetic", "epigenetic", "nutrition"],
+    correctAnswer: 1,
+    explanation: "(L2)",
+    explanationAr: "(L2)"
+  },
+
+  {
+    id: 173,
+    question: "The end of the …… century, scientists have been working on deciphering the genetic code…",
+    questionAr: "The end of the …… century, scientists have been working on deciphering the genetic code…",
+    type: 'multiple-choice',
+    options: ["eighteenth", "nineteenth", "twentieth"],
+    optionsAr: ["eighteenth", "nineteenth", "twentieth"],
+    correctAnswer: 2,
+    explanation: "(L1)",
+    explanationAr: "(L1)"
+  },
+
+  {
+    id: 174,
+    question: "Vitamin …… affects all genes with its activity related to the manufacture of purine and premen…",
+    questionAr: "Vitamin …… affects all genes with its activity related to the manufacture of purine and premen…",
+    type: 'multiple-choice',
+    options: ["B1", "B2", "B6"],
+    optionsAr: ["B1", "B2", "B6"],
+    correctAnswer: 2,
+    explanation: "(L3)",
+    explanationAr: "(L3)"
+  },
+
+  {
+    id: 175,
+    question: "Genetic modification became solution to treat many …… diseases by adding a healthy gene or removing the defective gene.",
+    questionAr: "Genetic modification became solution to treat many …… diseases by adding a healthy gene or removing the defective gene.",
+    type: 'multiple-choice',
+    options: ["genetic", "chronic", "hereditary"],
+    optionsAr: ["genetic", "chronic", "hereditary"],
+    correctAnswer: 0,
+    explanation: "(L1)",
+    explanationAr: "(L1)"
+  },
+
+  {
+    id: 176,
+    question: "…… science don't examine the functional changes that occur to the genetics.",
+    questionAr: "…… science don't examine the functional changes that occur to the genetics.",
+    type: 'fill-blank',
+    options: ["epigenetic"],
+    optionsAr: ["epigenetic"],
+    correctAnswer: 0,
+    explanation: "(L1: “examines the functional changes that occur to the genetics”)",
+    explanationAr: "(L1: “examines the functional changes that occur to the genetics”)"
+  },
+
+  {
+    id: 177,
+    question: "…… studies the effect of individual gene variation on the interaction between diet and health.",
+    questionAr: "…… studies the effect of individual gene variation on the interaction between diet and health.",
+    type: 'fill-blank',
+    options: ["Nutrigenetics"],
+    optionsAr: ["Nutrigenetics"],
+    correctAnswer: 0,
+    explanation: "(L2)",
+    explanationAr: "(L2)"
+  },
+
+  {
+    id: 178,
+    question: "…… affects all genes in terms of being considered part of the synthesis of thiamine pyrophosphate (TPP).",
+    questionAr: "…… affects all genes in terms of being considered part of the synthesis of thiamine pyrophosphate (TPP).",
+    type: 'fill-blank',
+    options: ["Thiamine"],
+    optionsAr: ["Thiamine"],
+    correctAnswer: 0,
+    explanation: "(L3)",
+    explanationAr: "(L3)"
+  },
+
+  {
+    id: 179,
+    question: "In Phenylketonuria the enzyme …… hydroxylase is absent…",
+    questionAr: "In Phenylketonuria the enzyme …… hydroxylase is absent…",
+    type: 'fill-blank',
+    options: ["phenylalanine"],
+    optionsAr: ["phenylalanine"],
+    correctAnswer: 0,
+    explanation: "(L3)",
+    explanationAr: "(L3)"
+  },
+
+  {
+    id: 180,
+    question: "In animal experiments, a diet rich in …… disrupted memory in mice.",
+    questionAr: "In animal experiments, a diet rich in …… disrupted memory in mice.",
+    type: 'fill-blank',
+    options: ["fructose"],
+    optionsAr: ["fructose"],
+    correctAnswer: 0,
+    explanation: "(L1)",
+    explanationAr: "(L1)"
+  },
+
+  {
+    id: 181,
+    question: "Around one …… of cancer deaths are due to high body mass index.",
+    questionAr: "Around one …… of cancer deaths are due to high body mass index.",
+    type: 'fill-blank',
+    options: ["third"],
+    optionsAr: ["third"],
+    correctAnswer: 0,
+    explanation: "(L3: “Around one third of cancer deaths are due to…”)",
+    explanationAr: "(L3: “Around one third of cancer deaths are due to…”)"
+  },
+
+  {
+    id: 182,
+    question: "Different dietary factors can …… cancer risk.",
+    questionAr: "Different dietary factors can …… cancer risk.",
+    type: 'fill-blank',
+    options: ["both increase or reduce"],
+    optionsAr: ["both increase or reduce"],
+    correctAnswer: 0,
+    explanation: "(L3: “dietary molecules can both increase or reduce the cancer risk”)",
+    explanationAr: "(L3: “dietary molecules can both increase or reduce the cancer risk”)"
+  },
+
+  {
+    id: 183,
+    question: "The scientist …… established the laws of genetics in the nineteenth century.",
+    questionAr: "The scientist …… established the laws of genetics in the nineteenth century.",
+    type: 'multiple-choice',
+    options: ["James Wattenson", "Mendel", "Francis Crick", "Max Planck"],
+    optionsAr: ["James Wattenson", "Mendel", "Francis Crick", "Max Planck"],
+    correctAnswer: 1,
+    explanation: "(Lecture 1): “Since the scientist Mendel established the laws of genetics in the nineteenth century…”",
+    explanationAr: "(Lecture 1): “Since the scientist Mendel established the laws of genetics in the nineteenth century…”"
+  },
+
+  {
+    id: 184,
+    question: "The discovery of the genetic chromosomes and the structure of the DNA molecule in ……….",
+    questionAr: "The discovery of the genetic chromosomes and the structure of the DNA molecule in ……….",
+    type: 'multiple-choice',
+    options: ["1953", "1935", "1955", "1933"],
+    optionsAr: ["1953", "1935", "1955", "1933"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “…through the discovery of the genetic chromosomes and the structure of the DNA molecule in 1953…”",
+    explanationAr: "(Lecture 1): “…through the discovery of the genetic chromosomes and the structure of the DNA molecule in 1953…”"
+  },
+
+  {
+    id: 185,
+    question: "The …… can be viewed as a record of information made up of letters and codes.",
+    questionAr: "The …… can be viewed as a record of information made up of letters and codes.",
+    type: 'multiple-choice',
+    options: ["Genome", "DNA", "Gene", "nucleotides"],
+    optionsAr: ["Genome", "DNA", "Gene", "nucleotides"],
+    correctAnswer: 0,
+    explanation: "(Lecture 1): “The genome can be viewed as a record of information made up of letters and codes…”",
+    explanationAr: "(Lecture 1): “The genome can be viewed as a record of information made up of letters and codes…”"
+  },
+
+  {
+    id: 186,
+    question: "The …… cascade in a specific order to form a helix of two strands that make up the DNA.",
+    questionAr: "The …… cascade in a specific order to form a helix of two strands that make up the DNA.",
+    type: 'multiple-choice',
+    options: ["Genome", "gene", "nucleotides", "chromosome"],
+    optionsAr: ["Genome", "gene", "nucleotides", "chromosome"],
+    correctAnswer: 2,
+    explanation: "(Lecture 1): “The nucleotides cascade in a specific order to form a helix of two strands that make up the DNA.”",
+    explanationAr: "(Lecture 1): “The nucleotides cascade in a specific order to form a helix of two strands that make up the DNA.”"
+  },
+
+  {
+    id: 187,
+    question: "Every disease was subject to a precise genetic study… by …… science.",
+    questionAr: "Every disease was subject to a precise genetic study… by …… science.",
+    type: 'multiple-choice',
+    options: ["geology", "genetic", "ecology", "zoology"],
+    optionsAr: ["geology", "genetic", "ecology", "zoology"],
+    correctAnswer: 1,
+    explanation: "Lecture 1: “…the genetic science brought life, so every disease was subject to a precise genetic study…”",
+    explanationAr: "Lecture 1: “…the genetic science brought life, so every disease was subject to a precise genetic study…”"
+  },
+
+  {
+    id: 188,
+    question: "…… science examine the functional changes that occur to the genetics.",
+    questionAr: "…… science examine the functional changes that occur to the genetics.",
+    type: 'multiple-choice',
+    options: ["genetic", "epigenetic", "geology", "zoology"],
+    optionsAr: ["genetic", "epigenetic", "geology", "zoology"],
+    correctAnswer: 1,
+    explanation: "Lecture 1: “This science investigates the functional (not the formative) changes…”",
+    explanationAr: "Lecture 1: “This science investigates the functional (not the formative) changes…”"
+  },
+
+  {
+    id: 189,
+    question: "…… are small segments of a DNA strand that are responsible for the inheritance of certain traits.",
+    questionAr: "…… are small segments of a DNA strand that are responsible for the inheritance of certain traits.",
+    type: 'multiple-choice',
+    options: ["Genome", "Genes", "nucleotides", "chromosome"],
+    optionsAr: ["Genome", "Genes", "nucleotides", "chromosome"],
+    correctAnswer: 1,
+    explanation: "Lecture 1: “Genes are small segments of a DNA strand that are responsible for the inheritance of certain traits, such as hair color and length.”",
+    explanationAr: "Lecture 1: “Genes are small segments of a DNA strand that are responsible for the inheritance of certain traits, such as hair color and length.”"
+  },
+
+  {
+    id: 190,
+    question: "A somatic cell contains …… chromosomes.",
+    questionAr: "A somatic cell contains …… chromosomes.",
+    type: 'multiple-choice',
+    options: ["16", "26", "36", "46"],
+    optionsAr: ["16", "26", "36", "46"],
+    correctAnswer: 3,
+    explanation: "Lecture 1: “A somatic cell contains 46 chromosomes…”",
+    explanationAr: "Lecture 1: “A somatic cell contains 46 chromosomes…”"
+  },
+
+  {
+    id: 191,
+    question: "…… studies the external factors that activate or inhibit the work of genes.",
+    questionAr: "…… studies the external factors that activate or inhibit the work of genes.",
+    type: 'multiple-choice',
+    options: ["Proteomics", "Epigenetics", "Transcriptomics", "Omics"],
+    optionsAr: ["Proteomics", "Epigenetics", "Transcriptomics", "Omics"],
+    correctAnswer: 1,
+    explanation: "Lecture 1: “And it studies the external factors that activate or inhibit the work of genes…”",
+    explanationAr: "Lecture 1: “And it studies the external factors that activate or inhibit the work of genes…”"
+  },
+
+  {
+    id: 192,
+    question: "In animal experiments, a diet rich in …… disrupted memory in mice.",
+    questionAr: "In animal experiments, a diet rich in …… disrupted memory in mice.",
+    type: 'multiple-choice',
+    options: ["fructose", "sucrose", "lactose", "maltose"],
+    optionsAr: ["fructose", "sucrose", "lactose", "maltose"],
+    correctAnswer: 0,
+    explanation: "Lecture 1.",
+    explanationAr: "Lecture 1."
+  },
+
+  {
+    id: 193,
+    question: "Credit goes to scientist …… for decoding the deoxyribonucleic acid (DNA).",
+    questionAr: "Credit goes to scientist …… for decoding the deoxyribonucleic acid (DNA).",
+    type: 'multiple-choice',
+    options: ["James Wattenson and Francis Crick", "Mendel", "Charles Darwin", "Max Planck"],
+    optionsAr: ["James Wattenson and Francis Crick", "Mendel", "Charles Darwin", "Max Planck"],
+    correctAnswer: 0,
+    explanation: "Lecture 1: “In 1953 James Wattenson and Francis Crick were able to bring out to the world a unique scientific Mona Lisa by decoding the deoxyribonucleic acid (DNA)…”",
+    explanationAr: "Lecture 1: “In 1953 James Wattenson and Francis Crick were able to bring out to the world a unique scientific Mona Lisa by decoding the deoxyribonucleic acid (DNA)…”"
+  },
+
+  {
+    id: 194,
+    question: "In …… James Wattenson and Francis Crick were able for decoding the DNA.",
+    questionAr: "In …… James Wattenson and Francis Crick were able for decoding the DNA.",
+    type: 'multiple-choice',
+    options: ["1953", "1954", "1955", "1933"],
+    optionsAr: ["1953", "1954", "1955", "1933"],
+    correctAnswer: 0,
+    explanation: "Lecture 1 (same quote).",
+    explanationAr: "Lecture 1 (same quote)."
+  },
+
+  {
+    id: 195,
+    question: "These nitrogenous bases in the DNA molecule their arrangement it is called the …….",
+    questionAr: "These nitrogenous bases in the DNA molecule their arrangement it is called the …….",
+    type: 'multiple-choice',
+    options: ["genotype", "genome", "genetic code", "nucleotides"],
+    optionsAr: ["genotype", "genome", "genetic code", "nucleotides"],
+    correctAnswer: 2,
+    explanation: "Lecture 1: “…in addition to their arrangement It is called the genetic code…”",
+    explanationAr: "Lecture 1: “…in addition to their arrangement It is called the genetic code…”"
+  },
+
+  {
+    id: 196,
+    question: "The human genome contains about 25 ……. genes.",
+    questionAr: "The human genome contains about 25 ……. genes.",
+    type: 'multiple-choice',
+    options: ["hundred", "thousand", "ten hundred", "ten thousand"],
+    optionsAr: ["hundred", "thousand", "ten hundred", "ten thousand"],
+    correctAnswer: 1,
+    explanation: "Lecture 1: “The human genome contains about 25 thousand genes…”",
+    explanationAr: "Lecture 1: “The human genome contains about 25 thousand genes…”"
+  },
+
+  {
+    id: 197,
+    question: "…… to better understand nutrient gene interactions.",
+    questionAr: "…… to better understand nutrient gene interactions.",
+    type: 'multiple-choice',
+    options: ["Nutrigenomics", "Nutrigenetics", "Nutrigenetics and nutrigenomics both", "Epigenetics"],
+    optionsAr: ["Nutrigenomics", "Nutrigenetics", "Nutrigenetics and nutrigenomics both", "Epigenetics"],
+    correctAnswer: 2,
+    explanation: "Lecture 2: “Nutrigenetics and nutrigenomics both aim to better understand nutrient gene interactions (Figure1).”",
+    explanationAr: "Lecture 2: “Nutrigenetics and nutrigenomics both aim to better understand nutrient gene interactions (Figure1).”"
+  },
+
+  {
+    id: 198,
+    question: "(Figure 1: Genes → Nutrients, “Polymorphisms”; Nutrients → Genes, “Gene expression”) The arrow of polymorphisms from genes to nutrients represents:",
+    questionAr: "(Figure 1: Genes → Nutrients, “Polymorphisms”; Nutrients → Genes, “Gene expression”) The arrow of polymorphisms from genes to nutrients represents:",
+    type: 'multiple-choice',
+    options: ["Nutrigenomics", "Epigenetics", "Nutrigenetics"],
+    optionsAr: ["Nutrigenomics", "Epigenetics", "Nutrigenetics"],
+    correctAnswer: 2,
+    explanation: "Lecture 2, Figure 1: “Nutrigenetics – Polymorphisms” (Genes → Nutrients); “Nutrigenomic – Gene expression” (Nutrients → Genes).",
+    explanationAr: "Lecture 2, Figure 1: “Nutrigenetics – Polymorphisms” (Genes → Nutrients); “Nutrigenomic – Gene expression” (Nutrients → Genes)."
+  },
+
+  {
+    id: 199,
+    question: "Eating foods rich in sugars such as glucose and fructose, the liver converts them into fats, and the increase in fat production leads to the suspension of the gene that controls sex hormones, specifically ……",
+    questionAr: "Eating foods rich in sugars such as glucose and fructose, the liver converts them into fats, and the increase in fat production leads to the suspension of the gene that controls sex hormones, specifically ……",
+    type: 'multiple-choice',
+    options: ["estrogen", "testosterone", "estrogen and testosterone", "adrenaline"],
+    optionsAr: ["estrogen", "testosterone", "estrogen and testosterone", "adrenaline"],
+    correctAnswer: 2,
+    explanation: "Lecture 2: “…specifically estrogen and testosterone.”",
+    explanationAr: "Lecture 2: “…specifically estrogen and testosterone.”"
+  },
+
+  {
+    id: 200,
+    question: "…… affects all genes in terms of being considered part of the synthesis of thiamine pyrophosphate (TPP).",
+    questionAr: "…… affects all genes in terms of being considered part of the synthesis of thiamine pyrophosphate (TPP).",
+    type: 'fill-blank',
+    options: ["Thiamine"],
+    optionsAr: ["Thiamine"],
+    correctAnswer: 0,
+    explanation: "Lecture 3.",
+    explanationAr: "Lecture 3."
+  },
+
+  {
+    id: 201,
+    question: "The …… affects all genes in terms of being considered part of the composition of the biological material (FAD).",
+    questionAr: "The …… affects all genes in terms of being considered part of the composition of the biological material (FAD).",
+    type: 'fill-blank',
+    options: ["riboflavin"],
+    optionsAr: ["riboflavin"],
+    correctAnswer: 0,
+    explanation: "Lecture 3.",
+    explanationAr: "Lecture 3."
+  },
+
+  {
+    id: 202,
+    question: "In …… the enzyme phenylalanine hydroxylase is absent…",
+    questionAr: "In …… the enzyme phenylalanine hydroxylase is absent…",
+    type: 'multiple-choice',
+    options: ["Phenylketonuria", "cystinuria", "hyperphenylalaninemia", "alcaptonuria"],
+    optionsAr: ["Phenylketonuria", "cystinuria", "hyperphenylalaninemia", "alcaptonuria"],
+    correctAnswer: 0,
+    explanation: "Lecture 3.",
+    explanationAr: "Lecture 3."
+  },
+
+  {
+    id: 203,
+    question: "Genetics play a significant role in our lives and they affect our health, behavior, nutrition, and even our life choices.",
+    questionAr: "Genetics play a significant role in our lives and they affect our health, behavior, nutrition, and even our life choices.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L1)",
+    explanationAr: "(L1)"
+  },
+
+  {
+    id: 204,
+    question: "It has also become possible to read the detailed genetic map for each person and to predict risk factors for various diseases.",
+    questionAr: "It has also become possible to read the detailed genetic map for each person and to predict risk factors for various diseases.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L1)",
+    explanationAr: "(L1)"
+  },
+
+  {
+    id: 205,
+    question: "A male inherits an X chromosome from the father and a Y chromosome from her mother.",
+    questionAr: "A male inherits an X chromosome from the father and a Y chromosome from her mother.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(L1: “a male inherits an X chromosome from the mother and a Y chromosome from her father.”)",
+    explanationAr: "(L1: “a male inherits an X chromosome from the mother and a Y chromosome from her father.”)"
+  },
+
+  {
+    id: 206,
+    question: "The stop a pregnant woman from consuming alcohol and taking folic acid supplements during pregnancy can not protect her baby.",
+    questionAr: "The stop a pregnant woman from consuming alcohol and taking folic acid supplements during pregnancy can not protect her baby.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(L1: “…can protect her baby from the negative influence of her genes…”)",
+    explanationAr: "(L1: “…can protect her baby from the negative influence of her genes…”)"
+  },
+
+  {
+    id: 207,
+    question: "The Human Genome Project, which was formally launched in 1990 with the aim of fully revealing the genetic material.",
+    questionAr: "The Human Genome Project, which was formally launched in 1990 with the aim of fully revealing the genetic material.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L1)",
+    explanationAr: "(L1)"
+  },
+
+  {
+    id: 208,
+    question: "Genetic monogenic diseases such as cystic fibrosis, hemophilia, and some cancerous diseases.",
+    questionAr: "Genetic monogenic diseases such as cystic fibrosis, hemophilia, and some cancerous diseases.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L1)",
+    explanationAr: "(L1)"
+  },
+
+  {
+    id: 209,
+    question: "Disabling this gene due to low-sugar eating leads to an increase in the amount of sex hormones it causes infertility.",
+    questionAr: "Disabling this gene due to low-sugar eating leads to an increase in the amount of sex hormones it causes infertility.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(high-sugar) (L2: “…disabling this gene due to high-sugar eating leads to an increase in the amount of sex hormones…”)",
+    explanationAr: "(high-sugar) (L2: “…disabling this gene due to high-sugar eating leads to an increase in the amount of sex hormones…”)"
+  },
+
+  {
+    id: 210,
+    question: "Nutrigenomics studies the effect of individual gene variation on the interaction between diet and health.",
+    questionAr: "Nutrigenomics studies the effect of individual gene variation on the interaction between diet and health.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(Nutrigenetics) (L2)",
+    explanationAr: "(Nutrigenetics) (L2)"
+  },
+
+  {
+    id: 211,
+    question: "Some foods cause obesity for some people, they cannot be the cause of obesity for others.",
+    questionAr: "Some foods cause obesity for some people, they cannot be the cause of obesity for others.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 1,
+    explanation: "(L2: “…while some foods cause obesity for some people, they can be the cause of thinness for others.”)",
+    explanationAr: "(L2: “…while some foods cause obesity for some people, they can be the cause of thinness for others.”)"
+  },
+
+  {
+    id: 212,
+    question: "These differences in the genetic sequence of each individual are the responsible for each person responding in a different way to the environmental and lifestyle factors, such as diet.",
+    questionAr: "These differences in the genetic sequence of each individual are the responsible for each person responding in a different way to the environmental and lifestyle factors, such as diet.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L2)",
+    explanationAr: "(L2)"
+  },
+
+  {
+    id: 213,
+    question: "The effect of food and its components on each individual will be different depending on specific genetic characteristics.",
+    questionAr: "The effect of food and its components on each individual will be different depending on specific genetic characteristics.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L2)",
+    explanationAr: "(L2)"
+  },
+
+  {
+    id: 214,
+    question: "Every human being has a genetic predisposition to infection with a number of these diseases, but his affliction with these diseases is not inevitable rather, it depends on the type of food.",
+    questionAr: "Every human being has a genetic predisposition to infection with a number of these diseases, but his affliction with these diseases is not inevitable rather, it depends on the type of food.",
+    type: 'true-false',
+    options: ["True", "False"],
+    optionsAr: ["True", "False"],
+    correctAnswer: 0,
+    explanation: "(L2)",
+    explanationAr: "(L2)"
+  }
+]
