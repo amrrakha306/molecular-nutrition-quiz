@@ -28,7 +28,9 @@ import {
   Lightbulb,
   Pencil,
   RefreshCw,
-  Link2
+  Link2,
+  Shuffle,
+  ListOrdered
 } from 'lucide-react'
 import { quizPart1, quizPart2, quizPart3, quizPart4, quizPart5, quizPart6, quizPart7, quizPart8, quizPart9, quizPart10, quizPart11, quizPart12, quizPart13, quizPart14, quizPart15 } from '@/lib/quiz-data'
 
@@ -139,6 +141,9 @@ const translations = {
     part14Topics: 'السمنة، السرطان، السكري، أجهزة المعمل',
     part15Topics: '8 امتحانات سابقة: فاينل وميدتيرم',
     chooseExam: 'اختار نوع الامتحان',
+    shuffleLabel: 'ترتيب الأسئلة',
+    shuffleOrdered: 'بالترتيب',
+    shuffleRandom: 'عشوائي',
     comprehensiveExam: 'امتحان شامل',
     part1Title: 'الجزء الأول',
     part2Title: 'الجزء التاني',
@@ -254,6 +259,9 @@ const translations = {
     part14Topics: 'Obesity, Cancer, Diabetes, Lab Devices',
     part15Topics: '8 past exams: final & mid-term',
     chooseExam: 'Choose Exam Type',
+    shuffleLabel: 'Question Order',
+    shuffleOrdered: 'In Order',
+    shuffleRandom: 'Shuffled',
     comprehensiveExam: 'Comprehensive Exam',
     part1Title: 'Part 1',
     part2Title: 'Part 2',
@@ -494,6 +502,8 @@ export default function Home() {
   const [timeLeft, setTimeLeft] = useState(0)
   const [questionStartTime, setQuestionStartTime] = useState(Date.now())
   const [quizMode, setQuizMode] = useState<QuizMode>('all')
+  const [shuffleQuestions, setShuffleQuestions] = useState<boolean>(false)
+  const [questionOrder, setQuestionOrder] = useState<number[]>([])
   const [language, setLanguage] = useState<Language>('ar')
   const [quizStartTime, setQuizStartTime] = useState<number>(0)
   const [totalTimeSpent, setTotalTimeSpent] = useState<number>(0)
@@ -553,6 +563,8 @@ export default function Home() {
     })
   }
 
+  const orderedIndex = (i: number) => (questionOrder.length > i ? questionOrder[i] : i)
+
   const currentQuiz = currentScreen === 'all' ? allQuestions :
                       currentScreen === 'results' || currentScreen === 'cover' ? allQuestions :
                       allParts[getPartIndexFromScreen(currentScreen)]
@@ -563,7 +575,7 @@ export default function Home() {
 
   // Initialize shuffled indices when question changes
   useEffect(() => {
-    const currentQ = currentQuiz[currentQuestion]
+    const currentQ = currentQuiz[orderedIndex(currentQuestion)]
     if (currentQ?.type === 'matching' && currentQ.matchingItems) {
       const leftLen = currentQ.matchingItems.left.length
       const rightLen = currentQ.matchingItems.right.length
@@ -583,7 +595,7 @@ export default function Home() {
   const handleAnswerSelect = (answerIndex: number) => {
     if (showAnswer) return
     const questionKey = `${currentScreen}-${currentQuestion}`
-    const currentQ = currentQuiz[currentQuestion]
+    const currentQ = currentQuiz[orderedIndex(currentQuestion)]
     
     setSelectedAnswers(prev => ({ ...prev, [questionKey]: answerIndex }))
     setShowAnswer(true)
@@ -593,7 +605,7 @@ export default function Home() {
     setIsCorrect(correct)
     
     if (correct) {
-      addPartScore(getPartIndexForQuestion(currentScreen, currentQuestion))
+      addPartScore(getPartIndexForQuestion(currentScreen, orderedIndex(currentQuestion)))
     }
   }
 
@@ -671,7 +683,7 @@ export default function Home() {
   const handleMatchingSubmit = () => {
     if (showAnswer) return
     const questionKey = `${currentScreen}-${currentQuestion}`
-    const currentQ = currentQuiz[currentQuestion]
+    const currentQ = currentQuiz[orderedIndex(currentQuestion)]
     const selections = matchingSelections[questionKey] || []
     
     if (currentQ.matchingItems && selections.length === currentQ.matchingItems.left.length && !selections.includes(undefined as unknown as number)) {
@@ -682,7 +694,7 @@ export default function Home() {
       setIsCorrect(allCorrect)
       
       if (allCorrect) {
-        addPartScore(getPartIndexForQuestion(currentScreen, currentQuestion))
+        addPartScore(getPartIndexForQuestion(currentScreen, orderedIndex(currentQuestion)))
       }
     }
   }
@@ -690,7 +702,7 @@ export default function Home() {
   const handleFillBlankSubmit = () => {
     if (showAnswer) return
     const questionKey = `${currentScreen}-${currentQuestion}`
-    const currentQ = currentQuiz[currentQuestion]
+    const currentQ = currentQuiz[orderedIndex(currentQuestion)]
     const userAnswer = fillBlankAnswers[questionKey]?.trim().toLowerCase()
     
     if (userAnswer && userAnswer.length >= 3) {
@@ -711,7 +723,7 @@ export default function Home() {
       setShowHint(false)
       
       if (correct) {
-        addPartScore(getPartIndexForQuestion(currentScreen, currentQuestion))
+        addPartScore(getPartIndexForQuestion(currentScreen, orderedIndex(currentQuestion)))
       }
     }
   }
@@ -744,6 +756,9 @@ export default function Home() {
 
   const handleStartQuiz = (mode: QuizMode) => {
     setQuizMode(mode)
+    const seqTotal = mode === 'all' ? allQuestions.length : allParts[getPartIndexFromScreen(mode as Screen)].length
+    const seq = Array.from({ length: seqTotal }, (_, i) => i)
+    setQuestionOrder(shuffleQuestions ? shuffleArray(seq) : seq)
     setCurrentScreen(mode === 'all' ? 'all' : mode)
     setCurrentQuestion(0)
     setSelectedAnswers({})
@@ -1036,6 +1051,34 @@ export default function Home() {
                     </motion.div>
                     <span className="font-bold text-lg text-stone-800">Amr Rakha</span>
                   </motion.div>
+                </motion.div>
+
+                {/* Question Order Preference */}
+                <motion.div variants={fadeInUp} className="mb-6">
+                  <div className="flex items-center justify-center gap-3 flex-wrap">
+                    <span className="text-stone-700 font-semibold text-sm flex items-center gap-2">
+                      <RefreshCw className="w-4 h-4" style={{ color: colors.accent }} />
+                      {t.shuffleLabel}:
+                    </span>
+                    <div className="inline-flex rounded-full p-1 bg-stone-200/60 border border-stone-300/40 backdrop-blur-sm">
+                      <button
+                        onClick={() => setShuffleQuestions(false)}
+                        className="flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold transition-all duration-300"
+                        style={!shuffleQuestions ? { background: `linear-gradient(135deg, ${colors.accent}, ${colors.bronze})`, color: '#fff', boxShadow: '0 3px 10px rgba(107, 66, 35, 0.35)' } : { color: colors.accent }}
+                      >
+                        <ListOrdered className="w-4 h-4" />
+                        {t.shuffleOrdered}
+                      </button>
+                      <button
+                        onClick={() => setShuffleQuestions(true)}
+                        className="flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold transition-all duration-300"
+                        style={shuffleQuestions ? { background: `linear-gradient(135deg, ${colors.gold}, ${colors.secondary})`, color: '#fff', boxShadow: '0 3px 10px rgba(139, 105, 20, 0.35)' } : { color: colors.gold }}
+                      >
+                        <Shuffle className="w-4 h-4" />
+                        {t.shuffleRandom}
+                      </button>
+                    </div>
+                  </div>
                 </motion.div>
 
                 {/* Quiz Mode Selection */}
@@ -1461,7 +1504,7 @@ export default function Home() {
   }
 
   // Quiz Screen
-  const currentQ = currentQuiz[currentQuestion]
+  const currentQ = currentQuiz[orderedIndex(currentQuestion)]
   const questionKey = `${currentScreen}-${currentQuestion}`
   const selectedAnswer = selectedAnswers[questionKey]
 
