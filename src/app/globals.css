@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 20 14.3% 4.1%;
+    --card: 0 0% 100%;
+    --card-foreground: 20 14.3% 4.1%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 14.3% 4.1%;
+    --primary: 24 9.8% 10%;
+    --primary-foreground: 60 9.1% 97.8%;
+    --secondary: 60 4.8% 95.9%;
+    --secondary-foreground: 24 9.8% 10%;
+    --muted: 60 4.8% 95.9%;
+    --muted-foreground: 25 5.3% 44.7%;
+    --accent: 60 4.8% 95.9%;
+    --accent-foreground: 24 9.8% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 60 9.1% 97.8%;
+    --border: 20 5.9% 90%;
+    --input: 20 5.9% 90%;
+    --ring: 20 14.3% 4.1%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Cairo', 'Tajawal', 'Segoe UI', Tahoma, Arial, sans-serif;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Shiny gold effect — الأجزاء المميزة (8، 9، 14)
+   ═══════════════════════════════════════════════════════════════ */
+@keyframes goldSweep {
+  0%   { background-position: 180% 0; }
+  100% { background-position: -80% 0; }
+}
+
+@keyframes goldGlow {
+  0%, 100% {
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.35),
+                inset 0 0 10px rgba(255, 236, 170, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 28px rgba(212, 175, 55, 0.70),
+                inset 0 0 18px rgba(255, 236, 170, 0.45);
+  }
+}
+
+@keyframes goldSparkle {
+  0%, 100% { filter: brightness(1) saturate(1); }
+  50%      { filter: brightness(1.28) saturate(1.25); }
+}
+
+@keyframes goldText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+.gold-shine {
+  animation: goldGlow 2.6s ease-in-out infinite;
+}
+
+.gold-shine::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  border-radius: inherit;
+  background: linear-gradient(115deg,
+    rgba(255, 255, 255, 0) 30%,
+    rgba(255, 255, 255, 0.30) 46%,
+    rgba(255, 244, 200, 0.50) 50%,
+    rgba(255, 255, 255, 0.30) 54%,
+    rgba(255, 255, 255, 0) 70%);
+  background-size: 220% 100%;
+  background-repeat: no-repeat;
+  animation: goldSweep 3.2s linear infinite;
+}
+
+.gold-badge {
+  animation: goldSparkle 2.2s ease-in-out infinite;
+  box-shadow: 0 4px 14px rgba(184, 134, 11, 0.55);
+}
+
+.gold-text {
+  background-image: linear-gradient(90deg, #b8860b, #f6e27a, #d4af37, #f6e27a, #b8860b);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: goldText 4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gold-shine,
+  .gold-shine::after,
+  .gold-badge,
+  .gold-text {
+    animation: none;
+  }
+}
