@@ -710,7 +710,9 @@ export default function Home() {
       const correctAr = currentQ.optionsAr[currentQ.correctAnswer].toLowerCase().trim()
       const simEn = similarity(userAnswer, correctEn)
       const simAr = similarity(userAnswer, correctAr)
-      const correct = simEn >= 80 || simAr >= 80 || userAnswer === correctEn || userAnswer === correctAr
+      const distEn = levenshteinDistance(userAnswer, correctEn)
+      const distAr = levenshteinDistance(userAnswer, correctAr)
+      const correct = simEn >= 80 || simAr >= 80 || distEn <= 2 || distAr <= 2 || userAnswer === correctEn || userAnswer === correctAr
       
       if (!correct) {
         setShakeFillBlank(true)
